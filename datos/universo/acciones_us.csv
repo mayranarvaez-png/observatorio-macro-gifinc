@@ -739,6 +739,7 @@ AFIX,Allspring Broad Market Core Bond ETF,NYSE Arca,False,False,,,ETF
 AFJK,"Aimei Health Technology Co., Ltd",Nasdaq,False,False,,,Acción
 AFK,VanEck Africa Index ETF,NYSE Arca,False,False,,,ETF
 AFLG,First Trust Active Factor Large Cap ETF,NYSE Arca,False,False,,,ETF
+AFLR,Aligned Pathway Flourishing ETF,NYSE Arca,False,False,,,ETF
 AFMC,First Trust Active Factor Mid Cap ETF,NYSE Arca,False,False,,,ETF
 AFOS,ARS Focused Opportunity Strategy ETF,Nasdaq,False,False,,,ETF
 AFRI,Forafric Global PLC,Nasdaq,False,False,,,Acción
@@ -1873,7 +1874,6 @@ BOTJ,"Bank of the James Financial Group, Inc.",Nasdaq,False,False,,,Acción
 BOTT,Themes Humanoid Robotics ETF,Nasdaq,False,False,,,ETF
 BOTZ,Global X Robotics & Artificial Intelligence ETF,Nasdaq,False,False,,,ETF
 BOUT,CapForce IBD Breakout Opportunities ETF,NYSE Arca,False,False,,,ETF
-BOW,Bowhead Specialty Holdings Inc.,NYSE,False,False,,,Acción
 BOX,"Box, Inc.",NYSE,False,False,,,Acción
 BOXA,Alpha Architect Aggregate Bond ETF,Cboe BZX,False,False,,,ETF
 BOXL,Boxlight Corporation,Nasdaq,False,False,,,Acción
@@ -2883,7 +2883,7 @@ CWPD,CWP Premium Dividend ETF,Nasdaq,False,False,,,ETF
 CWPG,CWP Premium Growth ETF,Nasdaq,False,False,,,ETF
 CWS,AdvisorShares Focused Equity ETF,NYSE Arca,False,False,,,ETF
 CWST,"Casella Waste Systems, Inc.",Nasdaq,False,False,,,Acción
-CWT,California Water Service Group,NYSE,False,False,,,Acción
+CWT,Watermark Utilities,NYSE,False,False,,,Acción
 CWVX,Tradr 2X Long CRWV Daily ETF,Cboe BZX,False,False,,,ETF
 CWY,GraniteShares YieldBOOST CRWV ETF,Nasdaq,False,False,,,ETF
 CX,"Cemex, S.A.B. de C.V. Sponsored ADR",NYSE,False,False,,,Acción
@@ -3322,7 +3322,6 @@ DUSG,U.S. Small Cap Growth Portfolio: ETF Class Shares,Nasdaq,False,False,,,ETF
 DUSL,Direxion Daily Industrials Bull 3X ETF,NYSE Arca,False,False,,,ETF
 DUST,Direxion Daily Gold Miners Index Bear 2X ETF,NYSE Arca,False,False,,,ETF
 DUTY,U.S. Defense ETF,NYSE Arca,False,False,,,ETF
-DV,"DoubleVerify Holdings, Inc.",NYSE,False,False,,,Acción
 DVDN,Kingsbarn Dividend Opportunity ETF,NYSE Arca,False,False,,,ETF
 DVGR,DAC 3D Dividend Growth ETF,Nasdaq,False,False,,,ETF
 DVLU,First Trust Dorsey Wright Momentum & Value ETF,Nasdaq,False,False,,,ETF
@@ -7240,7 +7239,7 @@ NBTR,Neuberger Total Return Bond ETF,NYSE Arca,False,False,,,ETF
 NBTX,Nanobiotix S.A. - ADSs,Nasdaq,False,False,,,Acción
 NBXG,Neuberger Next Generation Connectivity Fund Inc.,NYSE,False,False,,,Acción
 NC,"NACCO Industries, Inc.",NYSE,False,False,,,Acción
-NCA,Nuveen California Municipal Value Fund,NYSE,False,False,,,Acción
+NCA,Nuveen California Municipal Income Fund,NYSE,False,False,,,Acción
 NCDL,Nuveen Churchill Direct Lending Corp.,NYSE,False,False,,,Acción
 NCEL,NewcelX Ltd.,Nasdaq,False,False,,,Acción
 NCEW,New Century Logistics (BVI) Limited,Nasdaq,False,False,,,Acción
@@ -7398,7 +7397,7 @@ NNNN,Anbio Biotechnology,Nasdaq,False,False,,,Acción
 NNOV,Innovator Growth-100 Power Buffer ETF - November,Cboe BZX,False,False,,,ETF
 NNOX,NANO-X IMAGING LTD,Nasdaq,False,False,,,Acción
 NNVC,"NanoViricides, Inc.",NYSE American,False,False,,,Acción
-NNY,Nuveen New York Municipal Value Fund,NYSE,False,False,,,Acción
+NNY,Nuveen New York Municipal Income Fund,NYSE,False,False,,,Acción
 NOA,North American Construction Group Ltd.,NYSE,False,False,,,Acción
 NOAH,Noah Holdings Limited,NYSE,False,False,,,Acción
 NOBL,ProShares S&P 500 Dividend Aristocrats ETF,Cboe BZX,False,False,,,ETF
@@ -7949,7 +7948,6 @@ PBJ,Invesco Food & Beverage ETF,NYSE Arca,False,False,,,ETF
 PBJA,PGIM S&P 500 Buffer 20 ETF - January,Cboe BZX,False,False,,,ETF
 PBJL,PGIM S&P 500 Buffer 20 ETF - July,Cboe BZX,False,False,,,ETF
 PBJN,PGIM S&P 500 Buffer 20 ETF - June,Cboe BZX,False,False,,,ETF
-PBK,PowerBank Corporation,Nasdaq,False,False,,,Acción
 PBL,PGIM Portfolio Ballast ETF,Cboe BZX,False,False,,,ETF
 PBLS,"Parabilis Medicines, Inc.",Nasdaq,False,False,,,Acción
 PBM,Psyence Biomedical Ltd.,Nasdaq,False,False,,,Acción
@@ -8245,6 +8243,7 @@ PORT,Southport Acquisition Corp. II,NYSE,False,False,,,Acción
 POST,"Post Holdings, Inc.",NYSE,False,False,,,Acción
 POW,VistaShares Electrification Supercycle ETF,NYSE Arca,False,False,,,ETF
 POWA,Invesco Bloomberg Pricing Power ETF,NYSE Arca,False,False,,,ETF
+POWB,PowerBank Corporation,Nasdaq,False,False,,,Acción
 POWI,"Power Integrations, Inc.",Nasdaq,False,False,,,Acción
 POWL,"Powell Industries, Inc.",Nasdaq,False,False,,,Acción
 POWR,iShares U.S. Power Infrastructure ETF,NYSE Arca,False,False,,,ETF
@@ -9615,7 +9614,6 @@ SOTK,Sono-Tek Corporation,Nasdaq,False,False,,,Acción
 SOUL,Soulpower Acquisition Corporation,NYSE,False,False,,,Acción
 SOUN,"SoundHound AI, Inc.",Nasdaq,False,False,,,Acción
 SOUX,Defiance Daily Target 2X Long SOUN ETF,Nasdaq,False,False,,,ETF
-SOVF,Sovereign's Capital Flourish Fund,NYSE Arca,False,False,,,ETF
 SOWG,Sow Good Inc.,Nasdaq,False,False,,,Acción
 SOXL,Direxion Daily Semiconductor Bull 3X ETF,NYSE Arca,False,False,,,ETF
 SOXQ,Invesco PHLX Semiconductor ETF,Nasdaq,False,False,,,ETF

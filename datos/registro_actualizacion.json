@@ -1,27 +1,27 @@
 {
   "pib_var_anual": {
     "estado": "ok",
-    "actualizado": "2026-11-27 12:51",
+    "actualizado": "2026-11-30 12:50",
     "ultimo_dato": "2026-07-01",
     "observaciones": 83
   },
   "desempleo": {
     "estado": "ok",
-    "actualizado": "2026-11-27 12:51",
+    "actualizado": "2026-11-30 12:50",
     "ultimo_dato": "2026-09-01",
     "observaciones": 237
   },
   "ipc_anual": {
     "estado": "ok",
-    "actualizado": "2026-11-27 12:51",
-    "ultimo_dato": "2026-09-01",
-    "observaciones": 261
+    "actualizado": "2026-11-30 12:50",
+    "ultimo_dato": "2026-10-01",
+    "observaciones": 262
   },
   "ipc_nucleo": {
     "estado": "ok",
-    "actualizado": "2026-11-27 12:51",
-    "ultimo_dato": "2026-09-01",
-    "observaciones": 261
+    "actualizado": "2026-11-30 12:50",
+    "ultimo_dato": "2026-10-01",
+    "observaciones": 262
   },
   "tpm": {
     "estado": "error",
@@ -29,7 +29,7 @@
     "ultimo_dato": "2026-11-26",
     "observaciones": 7999,
     "error": "not well-formed (invalid token): line 4, column 17",
-    "intento": "2026-11-27 12:51"
+    "intento": "2026-11-30 12:50"
   },
   "ibr_on": {
     "estado": "error",
@@ -37,7 +37,7 @@
     "ultimo_dato": "2026-11-25",
     "observaciones": 4608,
     "error": "not well-formed (invalid token): line 4, column 17",
-    "intento": "2026-11-27 12:51"
+    "intento": "2026-11-30 12:50"
   },
   "ibr_3m": {
     "estado": "error",
@@ -45,7 +45,7 @@
     "ultimo_dato": "2026-11-25",
     "observaciones": 3489,
     "error": "not well-formed (invalid token): line 4, column 17",
-    "intento": "2026-11-27 12:51"
+    "intento": "2026-11-30 12:50"
   },
   "tes_1": {
     "estado": "error",
@@ -53,7 +53,7 @@
     "ultimo_dato": "2026-10-01",
     "observaciones": 261,
     "error": "not well-formed (invalid token): line 4, column 17",
-    "intento": "2026-11-27 12:51"
+    "intento": "2026-11-30 12:50"
   },
   "tes_5": {
     "estado": "error",
@@ -61,7 +61,7 @@
     "ultimo_dato": "2026-10-01",
     "observaciones": 261,
     "error": "not well-formed (invalid token): line 4, column 17",
-    "intento": "2026-11-27 12:51"
+    "intento": "2026-11-30 12:50"
   },
   "tes_10": {
     "estado": "error",
@@ -69,7 +69,7 @@
     "ultimo_dato": "2026-10-01",
     "observaciones": 261,
     "error": "not well-formed (invalid token): line 4, column 17",
-    "intento": "2026-11-27 12:51"
+    "intento": "2026-11-30 12:50"
   },
   "colcap": {
     "estado": "error",
@@ -77,65 +77,65 @@
     "ultimo_dato": "2026-10-01",
     "observaciones": 226,
     "error": "not well-formed (invalid token): line 4, column 17",
-    "intento": "2026-11-27 12:51"
+    "intento": "2026-11-30 12:50"
   },
   "trm": {
     "estado": "ok",
-    "actualizado": "2026-11-27 12:51",
-    "ultimo_dato": "2026-11-26",
-    "observaciones": 5190
+    "actualizado": "2026-11-30 12:50",
+    "ultimo_dato": "2026-11-28",
+    "observaciones": 5191
   },
   "cuenta_corriente": {
     "estado": "ok",
-    "actualizado": "2026-11-27 12:51",
+    "actualizado": "2026-11-30 12:50",
     "ultimo_dato": "2025-01-01",
     "observaciones": 21
   },
   "ied": {
     "estado": "ok",
-    "actualizado": "2026-11-27 12:51",
+    "actualizado": "2026-11-30 12:50",
     "ultimo_dato": "2025-01-01",
     "observaciones": 21
   },
   "deuda_gobierno": {
     "estado": "ok",
-    "actualizado": "2026-11-27 12:51",
+    "actualizado": "2026-11-30 12:50",
     "ultimo_dato": "2024-01-01",
     "observaciones": 17
   },
   "balance_fiscal": {
     "estado": "ok",
-    "actualizado": "2026-11-27 12:51",
+    "actualizado": "2026-11-30 12:50",
     "ultimo_dato": "2024-01-01",
     "observaciones": 17
   },
   "ust_10": {
     "estado": "ok",
-    "actualizado": "2026-11-27 12:51",
-    "ultimo_dato": "2026-11-24",
-    "observaciones": 5478
-  },
-  "breakeven_10": {
-    "estado": "ok",
-    "actualizado": "2026-11-27 12:51",
+    "actualizado": "2026-11-30 12:50",
     "ultimo_dato": "2026-11-25",
     "observaciones": 5479
   },
+  "breakeven_10": {
+    "estado": "ok",
+    "actualizado": "2026-11-30 12:50",
+    "ultimo_dato": "2026-11-27",
+    "observaciones": 5480
+  },
   "ipc_usa": {
     "estado": "ok",
-    "actualizado": "2026-11-27 12:51",
+    "actualizado": "2026-11-30 12:50",
     "ultimo_dato": "2026-10-01",
     "observaciones": 249
   },
   "spread_tes_ust": {
     "estado": "ok",
-    "actualizado": "2026-11-27 12:51",
+    "actualizado": "2026-11-30 12:50",
     "ultimo_dato": "2026-10-01",
     "observaciones": 261
   },
   "damodaran": {
     "estado": "ok",
-    "actualizado": "2026-11-27 12:51",
+    "actualizado": "2026-11-30 12:50",
     "ultimo_dato": "2026-01-01"
   }
 }
