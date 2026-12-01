@@ -4165,7 +4165,7 @@ FLO,"Flowers Foods, Inc.",NYSE,False,False,,,Acción
 FLOC,Flowco Holdings Inc.,NYSE,False,False,,,Acción
 FLOT,iShares Floating Rate Bond ETF,Cboe BZX,False,False,,,ETF
 FLOW,Global X U.S. Cash Flow Kings 100 ETF,NYSE Arca,False,False,,,ETF
-FLQL,Franklin U.S. Large Cap Multifactor Index ETF,Cboe BZX,False,False,,,ETF
+FLQL,Franklin Core U.S. Enhanced Equity ETF,Cboe BZX,False,False,,,ETF
 FLQM,Franklin U.S. Mid Cap Multifactor Index ETF,Cboe BZX,False,False,,,ETF
 FLQS,Franklin U.S. Small Cap Multifactor Index ETF,Cboe BZX,False,False,,,ETF
 FLR,Fluor Corporation,NYSE,False,False,,,Acción
@@ -5041,7 +5041,6 @@ HFMF,Unlimited HFMF Managed Futures ETF,NYSE,False,False,,,ETF
 HFND,Unlimited HFND Multi-Strategy Return Tracker ETF,NYSE,False,False,,,ETF
 HFRO,Highland Opportunities and Income Fund,NYSE,False,False,,,Acción
 HFSI,Hartford Strategic Income ETF,Cboe BZX,False,False,,,ETF
-HFSP,TradersAI Large Cap Equity & Cash ETF,Nasdaq,False,False,,,ETF
 HFWA,Heritage Financial Corporation,Nasdaq,False,False,,,Acción
 HFXI,NYLIM FTSE International Equity Currency Neutral ETF,NYSE Arca,False,False,,,ETF
 HG,"Hamilton Insurance Group, Ltd.",NYSE,False,False,,,Acción
@@ -5272,7 +5271,6 @@ HYUP,Xtrackers High Beta High Yield Bond ETF,NYSE Arca,False,False,,,ETF
 HYXF,iShares ESG Advanced High Yield Corporate Bond ETF,Nasdaq,False,False,,,ETF
 HYZD,WisdomTree Interest Rate Hedged High Yield Bond Fund,Nasdaq,False,False,,,ETF
 HZN,Bright Horizon Energy Corporation,NYSE,False,False,,,Acción
-HZO,"MarineMax, Inc.  (FL)",NYSE,False,False,,,Acción
 IA,"Innovative Solutions and Support, Inc.",Nasdaq,False,False,,,Acción
 IACL,GraniteShares US 100 Autocallable Income ETF,Cboe BZX,False,False,,,ETF
 IACO,Idea Acquisition Corp.,Nasdaq,False,False,,,Acción
@@ -7771,7 +7769,7 @@ OPER,ETF ClearShares Ultra-Short Maturity ETF,NYSE Arca,False,False,,,ETF
 OPEX,Tradr 2X Long OPEN Daily ETF,Cboe BZX,False,False,,,ETF
 OPFI,OppFi Inc.,NYSE,False,False,,,Acción
 OPHC,"OptimumBank Holdings, Inc.",NYSE American,False,False,,,Acción
-OPHI,CollPlant Biotechnologies Ltd.,Nasdaq,False,False,,,Acción
+OPHI,OptiPhi Computing Ltd.,Nasdaq,False,False,,,Acción
 OPI,Office Properties Income Trust,Nasdaq,False,False,,,Acción
 OPK,"Opko Health, Inc.",Nasdaq,False,False,,,Acción
 OPLN,"OPENLANE, Inc.",NYSE,False,False,,,Acción
@@ -10758,7 +10756,6 @@ VAC,Marriott Vacations Worldwide Corporation,NYSE,False,False,,,Acción
 VAI,Valor Energy Incorporated,Nasdaq,False,False,,,Acción
 VAIC,VegaShares US Equity Autocallable Conservative Income ETF,NYSE Arca,False,False,,,ETF
 VAIE,VegaShares US Equity Autocallable Income ETF,NYSE Arca,False,False,,,ETF
-VAL,Valaris Limited,NYSE,False,False,,,Acción
 VALE,VALE S.A.,NYSE,False,False,,,Acción
 VALN,Valneva SE,Nasdaq,False,False,,,Acción
 VALQ,American Century U.S. Quality Value ETF,NYSE Arca,False,False,,,ETF
