@@ -1033,7 +1033,7 @@ SYY,Sysco,EE. UU.,NYSE,Acción,Consumer Staples,S&P 500
 T,AT&T,EE. UU.,NYSE,Acción,Communication Services,S&P 500
 TDG,TransDigm Group,EE. UU.,NYSE,Acción,Industrials,S&P 500
 TDY,Teledyne Technologies,EE. UU.,NYSE,Acción,Information Technology,S&P 500
-TECH,Bio-Techne,EE. UU.,Nasdaq,Acción,Health Care,S&P 500
+TECH,Bio-Techne,EE. UU.,—,Acción,Health Care,S&P 500
 TEL,TE Connectivity,EE. UU.,NYSE,Acción,Information Technology,S&P 500
 TFC,Truist Financial,EE. UU.,NYSE,Acción,Financials,S&P 500
 TGT,Target Corporation,EE. UU.,NYSE,Acción,Consumer Staples,S&P 500
@@ -1294,6 +1294,7 @@ ADXN,Addex Therapeutics Ltd,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 AEAQ,Activate Energy Acquisition Corp.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 AEBI,Aebi Schmidt Holding AG,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 AEC,Anfield Energy Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
+AECO,Wedbush Analog Economy ETF,EE. UU.,Otra,ETF,,ETF de EE. UU.
 AEF,"abrdn Emerging Markets ex-China Fund, Inc.",EE. UU.,NYSE American,Acción,,Nasdaq y NYSE
 AEG,Aegon Ltd. New York Registry Shares,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 AEHG,Leverage Shares 2X Long AEHR Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
@@ -1378,6 +1379,7 @@ AGRO,Adecoagro S.A.,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 AGRW,Allspring LT Large Growth ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 AGRZ,Agroz Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 AGX,"Argan, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
+AGXI,"Ace Green Holdings, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 AGYS,"Agilysys, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 AGZ,iShares  Agency Bond ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 AGZD,WisdomTree Interest Rate Hedged U.S. Aggregate Bond Fund,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
@@ -2406,7 +2408,7 @@ BMRC,Bank of Marin Bancorp,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 BMRN,BioMarin Pharmaceutical Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 BMSI,BNY Mellon Muti-Sector Income ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 BMVP,Invesco Bloomberg MVP Multi-factor ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
-BN,Brookfield Corporation Class A Limited Voting Shares,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
+BN,Brookfield Corporation Ltd. Class A Limited Voting Shares,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 BNAI,Brand Engagement Network Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 BNAV,Amplify Fairlead Tactical Bitcoin ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 BNC,BNB Standard Corporation,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
@@ -3246,6 +3248,7 @@ CPNM,Calamos Nasdaq-100 Structured Alt Protection ETF - March,EE. UU.,NYSE Arca,
 CPNQ,Calamos Nasdaq-100 Structured Alt Protection ETF December,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 CPNS,Calamos Nasdaq-100 Structured Alt Protection ETF  September,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 CPOP,"Pop Culture Group Co., Ltd",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
+CPQI,Counterpoint Quantitative International Equity ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 CPQL,Counterpoint Quantitative Large Equity ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 CPRA,Calamos Russell 2000 Structured Alt Protection ETF - April,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 CPRI,Capri Holdings Limited,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
@@ -3572,6 +3575,7 @@ DDL,Dingdong (Cayman) Limited,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 DDLS,WisdomTree Dynamic International SmallCap Equity Fund,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 DDM,ProShares Ultra Dow30,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 DDNQ,Innovator Growth-100 Dual Directional 5 Buffer ETF - Quarterly,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
+DDRX,Themes Memory ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 DDS,"Dillard's, Inc.",EE. UU.,Otra,Acción,,Nasdaq y NYSE
 DDSQ,Innovator Equity Dual Directional 5 Buffer ETF - Quarterly,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 DDT,Dillard's Capital Trust I,EE. UU.,Otra,Acción,,Nasdaq y NYSE
@@ -4109,6 +4113,7 @@ ELOL,Leverage Shares 100% TSLA AND 100% SPCX Daily ETF,EE. UU.,Nasdaq,ETF,,ETF d
 ELOX,"Eloxx Pharmaceuticals, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 ELPC,Companhia Paranaense de Energia (COPEL),EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 ELPW,Elong Power Holding Limited,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
+ELRY,"Elroy Air, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 ELS,"Equity Lifestyle Properties, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 ELTK,Eltek Ltd.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 ELTX,"Elicio Therapeutics, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
@@ -4498,6 +4503,7 @@ FCCO,First Community Corporation,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 FCDH,Forcendra Holding Limited,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 FCEF,First Trust Income Opportunities ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 FCEL,"FuelCell Energy, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
+FCEX,Tradr 2X Long FCEL Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 FCF,First Commonwealth Financial Corporation,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 FCFS,"FirstCash Holdings, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 FCFY,First Trust S&P 500 Diversified Free Cash Flow ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
@@ -6238,7 +6244,6 @@ IPVV,"InterPrivate Investment Partners V, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y
 IPW,iPower Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 IPWR,Ideal Power Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 IPX,IperionX Limited - American Depositary Share,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
-IPXG,Inection Point Acquisition Corp. VII,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 IQ,"iQIYI, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 IQDF,Northern Trust International Quality Dividend ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 IQDG,WisdomTree International Quality Dividend Growth Fund,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
@@ -6508,6 +6513,7 @@ JHS,John Hancock Income Securities Trust,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 JHSC,John Hancock Multifactor Small Cap ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 JHX,James Hardie Industries plc.,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 JIDE,JPMorgan International Dynamic ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
+JIDG,John Hancock International Dynamic Growth Select ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 JIG,JPMorgan International Growth ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 JIII,Janus Henderson Income ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 JILL,"J. Jill, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
@@ -7305,6 +7311,7 @@ MEM,Matthews Emerging Markets Equity Active ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE
 MEMA,Man Active Emerging Markets Alternative ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 MEME,Roundhill Meme Stock ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 MEMS,Matthews Emerging Markets Discovery Active ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
+MEMT,Tradr Triple Threat 2X Long Memory Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 MEMX,Matthews Emerging Markets ex China Active ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 MENS,Jyong Biotech Ltd.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 MEOH,Methanex Corporation,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
@@ -7445,6 +7452,7 @@ MLPR,ETRACS Quarterly Pay 1.5X Leveraged Alerian MLP Index ETN,EE. UU.,NYSE Arca
 MLPX,Global X MLP & Energy Infrastructure ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 MLR,"Miller Industries, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 MLRG,iShares MSCI USA ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
+MLRX,iShares MSCI USA Select Screened ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 MLSS,"Milestone Scientific, Inc.",EE. UU.,NYSE American,Acción,,Nasdaq y NYSE
 MLTX,MoonLake Immunotherapeutics,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 MLYS,"Mineralys Therapeutics, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
@@ -7562,6 +7570,7 @@ MRSK,Toews Agility Shares Managed Risk ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 MRT,"Marti Technologies, Inc.",EE. UU.,NYSE American,Acción,,Nasdaq y NYSE
 MRTN,"Marten Transport, Ltd.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 MRVI,"Maravai LifeSciences Holdings, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
+MRVQ,Tradr 2X Short MRVL Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 MRVU,Direxion Daily MRVL Bull 2X ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 MRVX,Corgi MRVL 2x Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 MRX,Marex Group Limited,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
@@ -7878,6 +7887,7 @@ NFTY,First Trust India Nifty 50 Equal Weight ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. 
 NFX,Corgi NFLX 2x Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 NFXL,Direxion Daily NFLX Bull 2X ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 NFXS,Direxion Daily NFLX Bear 1X ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
+NG,NovaGold Corp Voting,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 NGEN,NervGen Pharma Corp.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 NGG,"National Grid Transco, PLC National Grid PLC (NEW)",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 NGHT,Nicholas Bitcoin and Treasuries AfterDark ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
@@ -8109,7 +8119,7 @@ NVDX,T-Rex 2X Long NVIDIA Daily Target ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 NVDY,YieldMax NVDA Option Income Strategy ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 NVEC,NVE Corporation,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 NVG,Nuveen AMT-Free Municipal Credit Income Fund,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
-NVGS,Navigator Holdings Ltd.,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
+NVGS,Navigator Gas plc,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 NVIB,Direxion NVDA Defined Income Boost ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 NVII,REX NVDA Growth & Income ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 NVIR,Horizon Kinetics Energy and Remediation ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
@@ -8179,6 +8189,7 @@ OACP,OneAscent Core Plus Bond ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 OAEM,OneAscent Emerging Markets ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 OAIM,OneAscent International Equity ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 OAIW,OpenAI Lab Ecosystem ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
+OAKB,Oakmark Bond Fund: ETF Class Shares,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 OAKG,Oakmark Global Large Cap ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 OAKI,Oakmark International Large Cap ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 OAKL,Oakmark U.S. Concentrated ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
@@ -8346,6 +8357,7 @@ OPPJ,WisdomTree Japan Opportunities Fund,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 OPRA,Opera Limited,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 OPRT,Oportun Financial Corporation,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 OPRX,OptimizeRx Corporation,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
+OPTC,Themes Optical ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 OPTH,Optimi Health Corp.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 OPTO,Tuttle Capital Photonics Income Blast ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 OPTT,"Ocean Power Technologies, Inc.",EE. UU.,NYSE American,Acción,,Nasdaq y NYSE
@@ -8522,6 +8534,7 @@ PBQQ,PGIM Laddered Nasdaq-100 Buffer 12 ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 PBR,Petroleo Brasileiro S.A. Petrobras ADS,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 PBSC,Pacer Barings Secured Credit Flex ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 PBSE,PGIM S&P 500 Buffer 20 ETF - September,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
+PBT,"PBT Land and Minerals, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 PBTP,Invesco 0-5 Yr US TIPS ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 PBUB,Portfolio Building Block US Banks ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 PBUS,Invesco MSCI USA ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
@@ -8610,6 +8623,7 @@ PEY,Invesco High Yield Equity Dividend Achievers ETF,EE. UU.,Nasdaq,ETF,,ETF de 
 PEZ,Invesco Dorsey Wright Consumer Cyclicals Momentum ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 PFAI,Pinnacle Food Group Limited,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 PFDE,Pathfinder Disciplined US Equity ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
+PFDM,Pathfinder Disciplined Midcap Equity ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 PFEB,Innovator U.S. Equity Power Buffer ETF - February,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 PFGC,Performance Food Group Company,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 PFI,Invesco Dorsey Wright Financial Momentum ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
@@ -9182,6 +9196,7 @@ QTWO,"Q2 Holdings, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 QUA,Corgi QBTS 2x Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 QUAD,"Quad Graphics, Inc",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 QUAL,iShares MSCI USA Quality Factor ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
+QUAT,Tradr Triple Threat 2X Long Quantum Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 QUBT,Quantum Computing Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 QUBX,Tradr 2X Long QUBT Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 QUCY,Quantum Cyber N.V.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
@@ -9992,7 +10007,6 @@ SLDB,Solid Biosciences Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 SLDE,"Slide Insurance Holdings, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 SLDP,"Solid Power, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 SLDR,Global X Short-Term Treasury Ladder ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
-SLE,"Super League Enterprise, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 SLF,Sun Life Financial Inc.,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 SLG,SL Green Realty Corp,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 SLGB,Smart Logistics Global Limited,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
@@ -10179,6 +10193,7 @@ SPAI,Safe Pro Group Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 SPAL,GraniteShares 2x Long SpaceX Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 SPAM,Themes Cybersecurity ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 SPAQ,Horizon Kinetics SPAC Active ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
+SPAT,Tradr Triple Threat 2X Long Space Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 SPAX,T-REX 2X Long SPCX Daily Target ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 SPB,"Spectrum Brands Holdings, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 SPBC,Simplify US Equity PLUS Bitcoin Strategy ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
@@ -10423,6 +10438,7 @@ SUMA,SUMA Acquisition Corporation,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 SUNB,"Sunbelt Rentals Holdings, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 SUNE,"SUNation Energy, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 SUNS,"Sunrise Realty Trust, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
+SUPA,"Superplanet, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 SUPN,"Supernus, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 SUPP,TCW Transform Supply Chain ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 SUPV,Grupo Supervielle S.A.,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
@@ -11454,6 +11470,7 @@ VKTX,"Viking Therapeutics, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 VLGEA,"Village Super Market, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 VLN,Valens Semiconductor Ltd.,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 VLOS,Velos Acquisition I Corp.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
+VLOX,Tradr 2X Long VLO Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 VLRS,"Controladora Vuela Compania de Aviacion, S.A.B. de C.V.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 VLT,Invesco High Income Trust II,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 VLU,State Street SPDR S&P 1500 Value Tilt ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
@@ -11979,6 +11996,7 @@ XPOF,"Xponential Fitness, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 XPON,"Expion Energy, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 XPP,ProShares Ultra FTSE China 50,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 XPRO,Expro Ltd,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
+XPU,KICK CPU Index ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 XQBT,Amplify Top 10 Quantum ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 XQQI,NEOS Boosted Nasdaq-100 High Income ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 XQTM,Corgi Quantum Computing 2x Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
@@ -12035,6 +12053,7 @@ XUSM,MarketDesk International Momentum ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 XUSP,Innovator Uncapped Accelerated U.S. Equity ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 XV,Simplify Target 15 Distribution ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 XVAD,FT Vest AMD & Target Income ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
+XVAI,FT Vest ANT & Target Income ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 XVAP,FT Vest AAPL & Target Income ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 XVAZ,FT Vest AMZN & Target Income ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 XVGL,FT Vest GOOG & Target Income ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
