@@ -2252,7 +2252,6 @@ CCEF,Calamos CEF Income & Arbitrage ETF,NYSE Arca,False,False,,,ETF
 CCEL,"Cryo-Cell International, Inc.",NYSE American,False,False,,,Acción
 CCFE,Concourse Capital Focused Equity ETF,Nasdaq,False,False,,,ETF
 CCG,Cheche Group Inc.,Nasdaq,False,False,,,Acción
-CCHH,CCH Holdings Ltd,Nasdaq,False,False,,,Acción
 CCHP,Global X China Semiconductor ETF,Nasdaq,False,False,,,ETF
 CCIF,Carlyle Credit Income Fund Shares of Beneficial Interest,NYSE,False,False,,,Acción
 CCII,Cohen Circle Acquisition Corp. II,Nasdaq,False,False,,,Acción
@@ -2655,12 +2654,12 @@ CPER,United States Copper Index Fund ETV,NYSE Arca,False,False,,,ETF
 CPF,Central Pacific Financial Corp New,NYSE,False,False,,,Acción
 CPHC,Canterbury Park Holding Corporation,Nasdaq,False,False,,,Acción
 CPHI,"China Pharma Holdings, Inc.",NYSE American,False,False,,,Acción
-CPHY,F/m Compoundr High Yield Bond ETF,Nasdaq,False,False,,,ETF
 CPII,American Beacon Ionic Inflation Protection ETF,NYSE Arca,False,False,,,ETF
 CPIX,Cumberland Pharmaceuticals Inc.,Nasdaq,False,False,,,Acción
 CPK,Chesapeake Utilities Corporation,NYSE,False,False,,,Acción
 CPLB,NYLIM MacKay Core Plus Bond ETF,NYSE Arca,False,False,,,ETF
 CPLS,AB Core Plus Bond ETF,Nasdaq,False,False,,,ETF
+CPMN,WisdomTree Efficient Copper Plus Copper Miners Fund,Cboe BZX,False,False,,,ETF
 CPNG,"Coupang, Inc.",NYSE,False,False,,,Acción
 CPNJ,Calamos Nasdaq - 100 Structured Alt Protection ETF -June,NYSE Arca,False,False,,,ETF
 CPNM,Calamos Nasdaq-100 Structured Alt Protection ETF - March,NYSE Arca,False,False,,,ETF
@@ -3496,7 +3495,7 @@ EGY,"VAALCO Energy, Inc.",NYSE,False,False,,,Acción
 EH,EHang Holdings Limited - ADS,Nasdaq,False,False,,,Acción
 EHC,Encompass Health Corporation,NYSE,False,False,,,Acción
 EHCC,Global X Ethereum Covered Call ETF,Cboe BZX,False,False,,,ETF
-EHGO,Eshallgo Inc.,Nasdaq,False,False,,,Acción
+EHGO,Eshallgo International Inc,Nasdaq,False,False,,,Acción
 EHI,Western Asset Global High Income Fund Inc,NYSE,False,False,,,Acción
 EHLD,Euroholdings Ltd.,Nasdaq,False,False,,,Acción
 EHLS,Even Herd Long Short ETF,Nasdaq,False,False,,,ETF
@@ -3985,6 +3984,7 @@ FDTS,First Trust Developed Markets ex-US Small Cap AlphaDEX Fund,Nasdaq,False,Fa
 FDTX,Fidelity Disruptive Technology ETF,Nasdaq,False,False,,,ETF
 FDUS,Fidus Investment Corporation - Closed End Fund,Nasdaq,False,False,,,Acción
 FDV,Federated Hermes U.S. Strategic Dividend ETF,NYSE Arca,False,False,,,ETF
+FDVS,Foodverse Holding Limited,Nasdaq,False,False,,,Acción
 FDVV,Fidelity High Dividend ETF,NYSE Arca,False,False,,,ETF
 FEAC,Fidelity Enhanced U.S. All-Cap Equity ETF,NYSE Arca,False,False,,,ETF
 FEAM,"5E Advanced Materials, Inc.",Nasdaq,False,False,,,Acción
@@ -4791,7 +4791,6 @@ GPI,"Group 1 Automotive, Inc.",NYSE,False,False,,,Acción
 GPIQ,Goldman Sachs Nasdaq-100 Premium Income ETF,Nasdaq,False,False,,,ETF
 GPIX,Goldman Sachs S&P 500 Premium Income ETF,Nasdaq,False,False,,,ETF
 GPK,Graphic Packaging Holding Company,NYSE,False,False,,,Acción
-GPMT,Granite Point Mortgage Trust Inc.,NYSE,False,False,,,Acción
 GPOR,Gulfport Energy Corporation,NYSE,False,False,,,Acción
 GPRE,"Green Plains, Inc.",Nasdaq,False,False,,,Acción
 GPRK,Geopark Ltd,NYSE,False,False,,,Acción
@@ -5280,6 +5279,7 @@ HYSD,Columbia Short Duration High Yield ETF,NYSE Arca,False,False,,,ETF
 HYT,"Blackrock Corporate High Yield Fund, Inc.",NYSE,False,False,,,Acción
 HYTI,FT Vest High Yield & Target Income ETF,NYSE Arca,False,False,,,ETF
 HYTR,Counterpoint High Yield Trend ETF,NYSE,False,False,,,ETF
+HYUG,Leverage Shares Hyundai Group ETF,Cboe BZX,False,False,,,ETF
 HYUP,Xtrackers High Beta High Yield Bond ETF,NYSE Arca,False,False,,,ETF
 HYXF,iShares ESG Advanced High Yield Corporate Bond ETF,Nasdaq,False,False,,,ETF
 HYZD,WisdomTree Interest Rate Hedged High Yield Bond Fund,Nasdaq,False,False,,,ETF
@@ -7488,6 +7488,7 @@ NTCR,Nuveen Technology & Infrastructure Credit ETF,Nasdaq,False,False,,,ETF
 NTCT,"NetScout Systems, Inc.",Nasdaq,False,False,,,Acción
 NTES,"NetEase, Inc.",Nasdaq,False,False,,,Acción
 NTGR,"NETGEAR, Inc.",Nasdaq,False,False,,,Acción
+NTH,"Nth Cycle Holdings, Inc.",NYSE,False,False,,,Acción
 NTHI,"NeOnc Technologies Holdings, Inc.",Nasdaq,False,False,,,Acción
 NTIC,Northern Technologies International Corporation,Nasdaq,False,False,,,Acción
 NTIP,"Network-1 Technologies, Inc.",NYSE American,False,False,,,Acción
@@ -9106,6 +9107,7 @@ SAMG,Silvercrest Asset Management Group Inc.,Nasdaq,False,False,,,Acción
 SAMM,Strategas Macro Momentum ETF,NYSE Arca,False,False,,,ETF
 SAMO,Samos Energy Acquisition Corporation,NYSE,False,False,,,Acción
 SAMT,Strategas Macro Thematic Opportunities ETF,NYSE Arca,False,False,,,ETF
+SAMU,Leverage Shares Samsung Group ETF,Cboe BZX,False,False,,,ETF
 SAN,"Banco Santander, S.A. Sponsored ADR (Spain)",NYSE,False,False,,,Acción
 SANA,"Sana Biotechnology, Inc.",Nasdaq,False,False,,,Acción
 SANG,Sangoma Technologies Corporation,Nasdaq,False,False,,,Acción
@@ -9402,7 +9404,6 @@ SIO,Touchstone Strategic Income ETF,NYSE Arca,False,False,,,ETF
 SION,"Sionna Therapeutics, Inc.",Nasdaq,False,False,,,Acción
 SIOO,VistaShares Target 15 S&P 100 Distribution ETF,NYSE Arca,False,False,,,ETF
 SIRI,SiriusXM Holdings Inc.,Nasdaq,False,False,,,Acción
-SITC,SITE Centers Corp.,NYSE,False,False,,,Acción
 SITE,"SiteOne Landscape Supply, Inc.",NYSE,False,False,,,Acción
 SITM,SiTime Corporation,Nasdaq,False,False,,,Acción
 SITX,Tradr 2X Long SITM Daily ETF,Cboe BZX,False,False,,,ETF
@@ -9429,6 +9430,7 @@ SK,Corgi SK hynix 2x Daily ETF,Cboe BZX,False,False,,,ETF
 SKDD,GraniteShares 2x Short SK Hynix Daily ETF,Nasdaq,False,False,,,ETF
 SKE,Skeena Resources Limited,NYSE,False,False,,,Acción
 SKF,ProShares UltraShort Financials,NYSE Arca,False,False,,,ETF
+SKHH,Leverage Shares SK Group ETF,Cboe BZX,False,False,,,ETF
 SKHL,Direxion Daily SK Hynix Bull 2X ETF,NYSE Arca,False,False,,,ETF
 SKHQ,Leverage Shares 2X Short Sk Hynix Daily ETF,Cboe BZX,False,False,,,ETF
 SKHU,ProShares Ultra SK hynix,NYSE Arca,False,False,,,ETF
@@ -10148,7 +10150,6 @@ THM,"International Tower Hill Mines, Ltd.",NYSE American,False,False,,,Acción
 THMR,THOR AdaptiveRisk Dynamic ETF,NYSE,False,False,,,ETF
 THMZ,Lazard Equity Megatrends ETF,Nasdaq,False,False,,,ETF
 THNQ,ROBO Global Artificial Intelligence ETF,NYSE Arca,False,False,,,ETF
-THNR,Amplify Weight Loss Drug & Treatment ETF,NYSE Arca,False,False,,,ETF
 THO,"Thor Industries, Inc.",NYSE,False,False,,,Acción
 THOR,Thornburg Premium Income Builder ETF,NYSE Arca,False,False,,,ETF
 THQ,abrdn Healthcare Opportunities Fund Shares of Beneficial Interest,NYSE,False,False,,,Acción
@@ -10570,7 +10571,6 @@ UCRD,VictoryShares Corporate Bond ETF,Nasdaq,False,False,,,ETF
 UCTT,"Ultra Clean Holdings, Inc.",Nasdaq,False,False,,,Acción
 UCTX,Corgi UCTT 2x Daily ETF,Cboe BZX,False,False,,,ETF
 UDEC,Innovator U.S. Equity Ultra Buffer ETF - December,Cboe BZX,False,False,,,ETF
-UDI,USCF Dividend Income Fund,NYSE Arca,False,False,,,ETF
 UDIV,Franklin U.S. Core Dividend Tilt Index ETF,NYSE Arca,False,False,,,ETF
 UDN,Invesco DB USD Index Bearish ETF,NYSE Arca,False,False,,,ETF
 UDOW,ProShares UltraPro Dow30,NYSE Arca,False,False,,,ETF
