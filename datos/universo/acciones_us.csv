@@ -92,7 +92,6 @@ ACGL,Arch Capital Group,Nasdaq,True,False,Financials,Property & Casualty Insuran
 ACN,Accenture,NYSE,True,False,Information Technology,IT Consulting & Other Services,Acción
 ADM,Archer Daniels Midland,NYSE,True,False,Consumer Staples,Agricultural Products & Services,Acción
 AEE,Ameren,NYSE,True,False,Utilities,Multi-Utilities,Acción
-AES,AES Corporation,—,True,False,Utilities,Independent Power Producers & Energy Traders,Acción
 AFL,Aflac,NYSE,True,False,Financials,Life & Health Insurance,Acción
 AIG,American International Group,NYSE,True,False,Financials,Multi-line Insurance,Acción
 AIZ,Assurant,NYSE,True,False,Financials,Multi-line Insurance,Acción
@@ -405,6 +404,7 @@ RDDT,Reddit,NYSE,True,False,Communication Services,Interactive Media & Services,
 REG,Regency Centers,Nasdaq,True,False,Real Estate,Retail REITs,Acción
 RF,Regions Financial Corporation,NYSE,True,False,Financials,Regional Banks,Acción
 RJF,Raymond James Financial,NYSE,True,False,Financials,Investment Banking & Brokerage,Acción
+RKT,Rocket Companies,NYSE,True,False,Financials,Commercial & Residential Mortgage Finance,Acción
 RL,Ralph Lauren Corporation,NYSE,True,False,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",Acción
 RMD,ResMed,NYSE,True,False,Health Care,Health Care Equipment,Acción
 ROK,Rockwell Automation,NYSE,True,False,Industrials,Electrical Components & Equipment,Acción
@@ -419,6 +419,7 @@ SJM,J.M. Smucker Company (The),NYSE,True,False,Consumer Staples,Packaged Foods &
 SKYD,Skydance,NYSE,True,False,Communication Services,Movies & Entertainment,Acción
 SLB,Schlumberger,NYSE,True,False,Energy,Oil & Gas Equipment & Services,Acción
 SMCI,Supermicro,Nasdaq,True,False,Information Technology,"Technology Hardware, Storage & Peripherals",Acción
+SN,SharkNinja,NYSE,True,False,Consumer Discretionary,Household Appliances,Acción
 SNA,Snap-on,NYSE,True,False,Industrials,Industrial Machinery & Supplies & Components,Acción
 SO,Southern Company,NYSE,True,False,Utilities,Electric Utilities,Acción
 SOLV,Solventum,NYSE,True,False,Health Care,Health Care Technology,Acción
@@ -438,7 +439,6 @@ SYY,Sysco,NYSE,True,False,Consumer Staples,Food Distributors,Acción
 T,AT&T,NYSE,True,False,Communication Services,Integrated Telecommunication Services,Acción
 TDG,TransDigm Group,NYSE,True,False,Industrials,Aerospace & Defense,Acción
 TDY,Teledyne Technologies,NYSE,True,False,Information Technology,Electronic Equipment & Instruments,Acción
-TECH,Bio-Techne,—,True,False,Health Care,Life Sciences Tools & Services,Acción
 TEL,TE Connectivity,NYSE,True,False,Information Technology,Electronic Manufacturing Services,Acción
 TFC,Truist Financial,NYSE,True,False,Financials,Diversified Banks,Acción
 TGT,Target Corporation,NYSE,True,False,Consumer Staples,Consumer Staples Merchandise Retail,Acción
@@ -800,7 +800,6 @@ AHLT,AHL Trend ETF,NYSE Arca,False,False,,,ETF
 AHMA,Ambitions Enterprise Management Co. L.L.C,Nasdaq,False,False,,,Acción
 AHR,"American Healthcare REIT, Inc.",NYSE,False,False,,,Acción
 AHRT,"AH Realty Trust, Inc.",NYSE,False,False,,,Acción
-AHT,Ashford Hospitality Trust Inc,NYSE,False,False,,,Acción
 AHYB,American Century Select High Yield ETF,NYSE Arca,False,False,,,ETF
 AHYM,Allspring High Yield Municipal Bond Fund ETF,Nasdaq,False,False,,,ETF
 AI,"C3.ai, Inc.",NYSE,False,False,,,Acción
@@ -4385,7 +4384,6 @@ FTHA,Forefront Tech Holdings Acquisition Corp,Nasdaq,False,False,,,Acción
 FTHB,FIS Faith Income ETF,NYSE Arca,False,False,,,ETF
 FTHF,First Trust Emerging Markets Human Flourishing ETF,NYSE Arca,False,False,,,ETF
 FTHI,First Trust BuyWrite Income ETF,Nasdaq,False,False,,,ETF
-FTHM,Fathom Holdings Inc.,Nasdaq,False,False,,,Acción
 FTHY,First Trust High Yield Opportunities 2027 Term Fund,NYSE,False,False,,,Acción
 FTI,TechnipFMC plc,NYSE,False,False,,,Acción
 FTIF,First Trust Bloomberg Inflation Sensitive Equity ETF,NYSE Arca,False,False,,,ETF
@@ -5924,7 +5922,7 @@ JFLX,JPMorgan Flexible Debt ETF,NYSE Arca,False,False,,,ETF
 JFR,Nuveen Floating Rate Income Fund,NYSE,False,False,,,Acción
 JFU,9F Inc.,Nasdaq,False,False,,,Acción
 JG,Aurora Mobile Limited,Nasdaq,False,False,,,Acción
-JGH,Nuveen Global High Income Fund,NYSE,False,False,,,Acción
+JGH,Nuveen Global Credit Income Fund,NYSE,False,False,,,Acción
 JGLO,JPMorgan Global Select Equity ETF,Nasdaq,False,False,,,ETF
 JGRO,JPMorgan Active Growth ETF,NYSE Arca,False,False,,,ETF
 JGRW,Jensen Quality Growth ETF,NYSE Arca,False,False,,,ETF
@@ -7180,7 +7178,6 @@ MYMJ,State Street My2030 Municipal Bond ETF,Nasdaq,False,False,,,ETF
 MYMK,State Street My2031 Municipal Bond ETF,Nasdaq,False,False,,,ETF
 MYML,State Street My2032 Municipal Bond ETF,Nasdaq,False,False,,,ETF
 MYN,"Blackrock MuniYield New York Quality Fund, Inc.",NYSE,False,False,,,Acción
-MYND,"Mynd.ai, Inc.",NYSE American,False,False,,,Acción
 MYO,Myomo Inc.,NYSE American,False,False,,,Acción
 MYPS,"PLAYSTUDIOS, Inc.",Nasdaq,False,False,,,Acción
 MYRG,"MYR Group, Inc.",Nasdaq,False,False,,,Acción
@@ -7195,7 +7192,7 @@ NAAS,NaaS Technology Inc.,Nasdaq,False,False,,,Acción
 NABL,"N-able, Inc.",NYSE,False,False,,,Acción
 NAC,Nuveen California Quality Municipal Income Fund,NYSE,False,False,,,Acción
 NACP,Impact Shares NAACP Minority Empowerment ETF,NYSE Arca,False,False,,,ETF
-NAD,Nuveen Quality Municipal Income Fund,NYSE,False,False,,,Acción
+NAD,Nuveen Municipal Income Fund Shares of Beneficial Interest,NYSE,False,False,,,Acción
 NAGE,"Niagen Bioscience, Inc.",Nasdaq,False,False,,,Acción
 NAII,"Natural Alternatives International, Inc.",Nasdaq,False,False,,,Acción
 NAIL,Direxion Daily Homebuilders & Supplies Bull 3X ETF,NYSE Arca,False,False,,,ETF
@@ -7281,7 +7278,7 @@ NDMO,Nuveen Dynamic Municipal Opportunities Fund,NYSE,False,False,,,Acción
 NDOW,Anydrus Advantage ETF,Cboe BZX,False,False,,,ETF
 NDRA,ENDRA Life Sciences Inc.,Nasdaq,False,False,,,Acción
 NE,Noble Corporation plc A,NYSE,False,False,,,Acción
-NEA,Nuveen AMT-Free Quality Municipal Income Fund,NYSE,False,False,,,Acción
+NEA,Nuveen AMT-Free Municipal Income Fund,NYSE,False,False,,,Acción
 NEAR,iShares Short Duration Bond Active ETF,Cboe BZX,False,False,,,ETF
 NEBX,Tradr 2X Long NBIS Daily ETF,Cboe BZX,False,False,,,ETF
 NECB,"NorthEast Community Bancorp, Inc.",Nasdaq,False,False,,,Acción
@@ -7391,7 +7388,7 @@ NMBL,NovaTide Flexible Allocation ETF,NYSE Arca,False,False,,,ETF
 NMCO,Nuveen Municipal Credit Opportunities Fund,NYSE,False,False,,,Acción
 NMFC,New Mountain Finance Corporation,Nasdaq,False,False,,,Acción
 NMG,Nouveau Monde Graphite Inc.,NYSE,False,False,,,Acción
-NMI,"Nuveen Municipal Income Fund, Inc.",NYSE,False,False,,,Acción
+NMI,"Nuveen Municipal High Income Fund, Inc.",NYSE,False,False,,,Acción
 NMIH,NMI Holdings Inc,Nasdaq,False,False,,,Acción
 NML,Neuberger Energy Infrastructure and Income Fund Inc.,NYSE American,False,False,,,Acción
 NMP,NMP Acquisition Corp.,Nasdaq,False,False,,,Acción
@@ -7438,7 +7435,7 @@ NP,Neptune Insurance Holdings Inc.,NYSE,False,False,,,Acción
 NPAC,New Providence Acquisition Corp. III,Nasdaq,False,False,,,Acción
 NPB,"Northpointe Bancshares, Inc.",NYSE,False,False,,,Acción
 NPCE,"Neuropace, Inc.",Nasdaq,False,False,,,Acción
-NPCT,Nuveen Core Plus Impact Fund,NYSE,False,False,,,Acción
+NPCT,Nuveen Credit and Impact Bond Fund,NYSE,False,False,,,Acción
 NPFE,NPF Core Equity ETF,Cboe BZX,False,False,,,ETF
 NPK,"National Presto Industries, Inc.",NYSE,False,False,,,Acción
 NPKI,NPK International Inc.,NYSE,False,False,,,Acción
@@ -8880,7 +8877,6 @@ RJVI,RJ Eagle Vertical Income ETF,NYSE Arca,False,False,,,ETF
 RKDA,"Arcadia Biosciences, Inc.",Nasdaq,False,False,,,Acción
 RKLX,Defiance Daily Target 2X Long RKLB ETF,Nasdaq,False,False,,,ETF
 RKSG,Ruk Strategic Growth ETF,NYSE Arca,False,False,,,ETF
-RKT,"Rocket Companies, Inc.",NYSE,False,False,,,Acción
 RKTO,Rocket One Inc.,Nasdaq,False,False,,,Acción
 RKX,Corgi RKLB 2x Daily ETF,Cboe BZX,False,False,,,ETF
 RLAY,"Relay Therapeutics, Inc.",Nasdaq,False,False,,,Acción
@@ -9564,7 +9560,6 @@ SMWB,Similarweb Ltd.,NYSE,False,False,,,Acción
 SMX,SMX (Security Matters) Public Limited Company,Nasdaq,False,False,,,Acción
 SMXT,Solarmax Technology Inc.,Nasdaq,False,False,,,Acción
 SMYY,GraniteShares YieldBOOST SMCI ETF,Nasdaq,False,False,,,ETF
-SN,"SharkNinja, Inc.",NYSE,False,False,,,Acción
 SNAG,Leverage Shares 2x Long SNAP Daily ETF,Nasdaq,False,False,,,ETF
 SNAL,"Snail, Inc.",Nasdaq,False,False,,,Acción
 SNAP,Snap Inc.,NYSE,False,False,,,Acción
@@ -10125,7 +10120,6 @@ TGB,Trekor Metals Limited,NYSE American,False,False,,,Acción
 TGE,The Generation Essentials Group,NYSE,False,False,,,Acción
 TGEN,Tecogen Inc.,NYSE American,False,False,,,Acción
 TGHL,The GrowHub Limited,Nasdaq,False,False,,,Acción
-TGL,Treasure Global Inc.,Nasdaq,False,False,,,Acción
 TGLB,T. Rowe Price Global Equity ETF,NYSE Arca,False,False,,,ETF
 TGLR,Wedbush LAFFER TENGLER New Era Value ETF,NYSE Arca,False,False,,,ETF
 TGLS,Tecnoglass Holdings Inc.,NYSE,False,False,,,Acción
@@ -10415,6 +10409,7 @@ TSEL,Touchstone Sands Capital US Select Growth ETF,Nasdaq,False,False,,,ETF
 TSEM,Tower Semiconductor Ltd.,Nasdaq,False,False,,,Acción
 TSEP,FT Vest Emerging Market Buffer ETF - September,Cboe BZX,False,False,,,ETF
 TSES,Truth Social American Energy Security ETF,NYSE Arca,False,False,,,ETF
+TSGB,Treasure Global Inc.,Nasdaq,False,False,,,Acción
 TSHA,"Taysha Gene Therapies, Inc.",Nasdaq,False,False,,,Acción
 TSI,"TCW Strategic Income Fund, Inc.",NYSE,False,False,,,Acción
 TSIB,Direxion TSLA Defined Income Boost ETF,Cboe BZX,False,False,,,ETF
