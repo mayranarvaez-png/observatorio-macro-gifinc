@@ -737,7 +737,6 @@ AFG,"American Financial Group, Inc.",NYSE,False,False,,,Acción
 AFGR,First Trust Multi-Manager Large Growth ETF,NYSE Arca,False,False,,,ETF
 AFIF,Anfield Universal Fixed Income ETF,Cboe BZX,False,False,,,ETF
 AFIX,Allspring Broad Market Core Bond ETF,NYSE Arca,False,False,,,ETF
-AFJK,"Aimei Health Technology Co., Ltd",Nasdaq,False,False,,,Acción
 AFK,VanEck Africa Index ETF,NYSE Arca,False,False,,,ETF
 AFLG,First Trust Active Factor Large Cap ETF,NYSE Arca,False,False,,,ETF
 AFLR,Aligned Pathway Flourishing ETF,NYSE Arca,False,False,,,ETF
@@ -1621,7 +1620,6 @@ BFIX,Build Bond Innovation ETF,NYSE Arca,False,False,,,ETF
 BFJA,FT Vest Bitcoin Strategy Floor15 ETF - January,NYSE Arca,False,False,,,ETF
 BFJL,FT Vest Bitcoin Strategy Floor15 ETF July,NYSE Arca,False,False,,,ETF
 BFLB,BufferLABS US Equity Dynamic Buffer ETF,Cboe BZX,False,False,,,ETF
-BFLR,"BlueFlare, Inc.",Nasdaq,False,False,,,Acción
 BFLX,iShares Flexible Equity Active ETF,Nasdaq,False,False,,,ETF
 BFLY,"Butterfly Network, Inc.",NYSE,False,False,,,Acción
 BFOC,FT Vest Bitcoin Strategy Floor15 ETF - October,NYSE Arca,False,False,,,ETF
@@ -5041,6 +5039,7 @@ HESM,Hess Midstream LP Class A Representing Limited Partner Interests,NYSE,False
 HEWJ,iShares Currency Hedged MSCI Japan ETF,NYSE Arca,False,False,,,ETF
 HEZU,iShares Currency Hedged MSCI Eurozone ETF,NYSE Arca,False,False,,,ETF
 HF,DGA Core Plus Absolute Return ETF,NYSE,False,False,,,ETF
+HFA,NAA Allocation ETF,Cboe BZX,False,False,,,ETF
 HFBL,"Home Federal Bancorp, Inc. of Louisiana",Nasdaq,False,False,,,Acción
 HFEQ,Unlimited HFEQ Equity Long/Short ETF,NYSE,False,False,,,ETF
 HFFG,HF Foods Group Inc.,Nasdaq,False,False,,,Acción
@@ -5875,7 +5874,6 @@ JATT,JATT II Acquisition Corp,Nasdaq,False,False,,,Acción
 JAVA,JPMorgan Active Value ETF,NYSE Arca,False,False,,,ETF
 JAZZ,Jazz Pharmaceuticals plc,Nasdaq,False,False,,,Acción
 JBBB,Janus Henderson B-BBB CLO ETF,Cboe BZX,False,False,,,ETF
-JBDI,JBDI Holdings Limited,Nasdaq,False,False,,,Acción
 JBGS,JBG SMITH Properties,NYSE,False,False,,,Acción
 JBI,"Janus International Group, Inc.",NYSE,False,False,,,Acción
 JBIO,"Jade Biosciences, Inc.",Nasdaq,False,False,,,Acción
@@ -7178,6 +7176,7 @@ MYMJ,State Street My2030 Municipal Bond ETF,Nasdaq,False,False,,,ETF
 MYMK,State Street My2031 Municipal Bond ETF,Nasdaq,False,False,,,ETF
 MYML,State Street My2032 Municipal Bond ETF,Nasdaq,False,False,,,ETF
 MYN,"Blackrock MuniYield New York Quality Fund, Inc.",NYSE,False,False,,,Acción
+MYND,"Mynd.ai, Inc.",NYSE American,False,False,,,Acción
 MYO,Myomo Inc.,NYSE American,False,False,,,Acción
 MYPS,"PLAYSTUDIOS, Inc.",Nasdaq,False,False,,,Acción
 MYRG,"MYR Group, Inc.",Nasdaq,False,False,,,Acción
@@ -7741,8 +7740,8 @@ OMEX,"Odyssey Marine Exploration, Inc.",Nasdaq,False,False,,,Acción
 OMF,"OneMain Holdings, Inc.",NYSE,False,False,,,Acción
 OMFL,Invesco Russell 1000 Dynamic Multifactor ETF,Cboe BZX,False,False,,,ETF
 OMFS,Invesco Russell 2000 Dynamic Multifactor ETF,Cboe BZX,False,False,,,ETF
-OMH,Ohmyhome Limited,Nasdaq,False,False,,,Acción
 OMSE,OMS Energy Technologies Inc.,Nasdaq,False,False,,,Acción
+OMSW,Ohmyswift Limited,Nasdaq,False,False,,,Acción
 ONB,Old National Bancorp,Nasdaq,False,False,,,Acción
 ONC,BeOne Medicines Ltd.,Nasdaq,False,False,,,Acción
 ONCH,1RT Acquisition Corp.,Nasdaq,False,False,,,Acción
@@ -9155,6 +9154,7 @@ SCDS,JPMorgan Fundamental Data Science Small Core ETF,Nasdaq,False,False,,,ETF
 SCDV,Bahl & Gaynor Small Cap Dividend ETF,NYSE Arca,False,False,,,ETF
 SCEC,Sterling Capital Enhanced Core Bond ETF,Cboe BZX,False,False,,,ETF
 SCEP,Sterling Capital Hedged Equity Premium Income ETF,Cboe BZX,False,False,,,ETF
+SCFL,Sterling Capital Large Cap Value Focused Factor ETF,Cboe BZX,False,False,,,ETF
 SCHA,Schwab U.S. Small-Cap ETF,NYSE Arca,False,False,,,ETF
 SCHB,Schwab U.S. Broad Market ETF,NYSE Arca,False,False,,,ETF
 SCHC,Schwab International Small-Cap Equity ETF,NYSE Arca,False,False,,,ETF
@@ -9190,6 +9190,7 @@ SCM,Stellus Capital Investment Corporation,NYSE,False,False,,,Acción
 SCMB,Schwab Municipal Bond ETF,NYSE Arca,False,False,,,ETF
 SCMC,Sterling Capital Multi-Strategy Income ETF,Cboe BZX,False,False,,,ETF
 SCMY,Corgi U.S. Small-Cap 15% Structured Buffer ETF - May Series,Cboe BZX,False,False,,,ETF
+SCNC,Sterling Capital North Carolina Intermediate Tax-Free ETF,Cboe BZX,False,False,,,ETF
 SCNI,Scinai Immunotherapeutics Ltd.,Nasdaq,False,False,,,Acción
 SCNM,Sterling Capital National Municipal Bond ETF,Cboe BZX,False,False,,,ETF
 SCNX,"Scienture Holdings, Inc.",Nasdaq,False,False,,,Acción
@@ -9201,9 +9202,11 @@ SCQC,SPACCircle Acquisition Corp.,Nasdaq,False,False,,,Acción
 SCSB,Sterling Capital Short Duration Bond ETF,Cboe BZX,False,False,,,ETF
 SCSC,"ScanSource, Inc.",Nasdaq,False,False,,,Acción
 SCSE,Corgi U.S. Small-Cap 15% Structured Buffer ETF - September Series,Cboe BZX,False,False,,,ETF
+SCSV,Sterling Capital Small Cap Value ETF,Cboe BZX,False,False,,,ETF
 SCTX,Scribe Therapeutics Inc.,Nasdaq,False,False,,,Acción
 SCUB,Sterling Capital Ultra Short Bond ETF,Cboe BZX,False,False,,,ETF
 SCUS,Schwab Ultra-Short Income ETF,NYSE Arca,False,False,,,ETF
+SCVA,Sterling Capital Virginia Intermediate Tax-Free ETF,Cboe BZX,False,False,,,ETF
 SCWO,374Water Inc.,Nasdaq,False,False,,,Acción
 SCYB,Schwab High Yield Bond ETF,NYSE Arca,False,False,,,ETF
 SCYX,"SCYNEXIS, Inc.",Nasdaq,False,False,,,Acción
@@ -9509,6 +9512,7 @@ SMCY,YieldMax SMCI Option Income Strategy ETF,NYSE Arca,False,False,,,ETF
 SMCZ,Defiance Daily Target 2X Short SMCI ETF,Nasdaq,False,False,,,ETF
 SMDC,Nomura Small and Mid Cap ETF,NYSE Arca,False,False,,,ETF
 SMDD,UltraPro Short MidCap400,NYSE Arca,False,False,,,ETF
+SMDS,DS Smith plc,NYSE,False,False,,,Acción
 SMDV,ProShares Russell 2000 Dividend Growers ETF,Cboe BZX,False,False,,,ETF
 SMDX,Intech S&P Small-Mid Cap Diversified Alpha ETF,NYSE Arca,False,False,,,ETF
 SMFG,Sumitomo Mitsui Financial Group Inc Unsponsored,NYSE,False,False,,,Acción
@@ -11697,4 +11701,5 @@ ZVRA,"Zevra Therapeutics, Inc.",Nasdaq,False,False,,,Acción
 ZWS,Zurn Elkay Water Solutions Corporation,NYSE,False,False,,,Acción
 ZYBT,Zhengye Biotechnology Holding Limited,Nasdaq,False,False,,,Acción
 ZYME,Zymeworks Inc.,Nasdaq,False,False,,,Acción
+ZYMX,JBDI Holdings Limited,Nasdaq,False,False,,,Acción
 ZYN,PTL LTD,Nasdaq,False,False,,,Acción
