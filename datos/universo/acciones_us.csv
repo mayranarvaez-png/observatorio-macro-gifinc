@@ -1219,7 +1219,6 @@ ASMU,Direxion Daily ASML Bull 2X ETF,Nasdaq,False,False,,,ETF
 ASMZ,Corgi ASML 2x Daily ETF,Cboe BZX,False,False,,,ETF
 ASND,Ascendis Pharma A/S,Nasdaq,False,False,,,Acción
 ASO,"Academy Sports and Outdoors, Inc.",Nasdaq,False,False,,,Acción
-ASPC,A SPAC III Acquisition Corp.,Nasdaq,False,False,,,Acción
 ASPE,"Aspen Neuroscience, Inc.",Nasdaq,False,False,,,Acción
 ASPI,ASP Isotopes Inc.,Nasdaq,False,False,,,Acción
 ASPN,"Aspen Aerogels, Inc.",NYSE,False,False,,,Acción
@@ -1775,7 +1774,7 @@ BLLN,"BillionToOne, Inc.",Nasdaq,False,False,,,Acción
 BLMN,"Bloomin' Brands, Inc.",Nasdaq,False,False,,,Acción
 BLND,"Blend Labs, Inc.",NYSE,False,False,,,Acción
 BLNE,"Beeline Holdings, Inc.",Nasdaq,False,False,,,Acción
-BLNK,Blink Charging Co.,Nasdaq,False,False,,,Acción
+BLNK,Blink Energy Co.,Nasdaq,False,False,,,Acción
 BLOK,Amplify Blockchain Technology ETF,NYSE Arca,False,False,,,ETF
 BLOX,Nicholas Crypto Income ETF,NYSE Arca,False,False,,,ETF
 BLRK,Bluerock Acquisition Corp.,Nasdaq,False,False,,,Acción
@@ -3858,6 +3857,7 @@ EYES,Corgi Data & Surveillance ETF,Cboe BZX,False,False,,,ETF
 EYLD,Cambria Emerging Shareholder Yield ETF,Cboe BZX,False,False,,,ETF
 EYPT,"EyePoint, Inc.",Nasdaq,False,False,,,Acción
 EZA,iShares MSCI South Africa Index Fund,NYSE Arca,False,False,,,ETF
+EZAI,AlphaDroid NextGen Defensive Momentum ETF,Nasdaq,False,False,,,ETF
 EZBC,Franklin Templeton Digital Holdings Trust Shares of Franklin Bitcoin ETF,Cboe BZX,False,False,,,ETF
 EZET,Franklin Ethereum ETF,Cboe BZX,False,False,,,ETF
 EZGO,EZGO Technologies Ltd.,Nasdaq,False,False,,,Acción
@@ -3867,6 +3867,7 @@ EZMO,AlphaDroid Broad Markets Momentum ETF,Nasdaq,False,False,,,ETF
 EZPW,"EZCORP, Inc. - Class A Non-Voting",Nasdaq,False,False,,,Acción
 EZPZ,Franklin Crypto Index ETF,Cboe BZX,False,False,,,ETF
 EZRO,AlphaDroid Defensive Sector Rotation ETF,Nasdaq,False,False,,,ETF
+EZSX,AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF,Nasdaq,False,False,,,ETF
 EZU,iShares MSCI Eurozone ETF,Cboe BZX,False,False,,,ETF
 FA,First Advantage Corporation,Nasdaq,False,False,,,Acción
 FAAA,Fidelity AAA CLO ETF,Nasdaq,False,False,,,ETF
@@ -4630,6 +4631,7 @@ GIAX,Nicholas Global Equity and Income ETF,NYSE Arca,False,False,,,ETF
 GIB,CGI Inc.,NYSE,False,False,,,Acción
 GIBO,GIBO Holdings Limited,Nasdaq,False,False,,,Acción
 GIC,Global Industrial Company,NYSE,False,False,,,Acción
+GICP,Guggenheim Core Plus Bond ETF,NYSE Arca,False,False,,,ETF
 GIEQ,Goldman Sachs Data Enhanced International Equity ETF,Nasdaq,False,False,,,ETF
 GIFT,"Giftify, Inc.",Nasdaq,False,False,,,Acción
 GIGB,Goldman Sachs Access Investment Grade Corporate Bond ETF,NYSE Arca,False,False,,,ETF
@@ -5870,7 +5872,6 @@ JANW,AllianzIM U.S. Large Cap Buffer20 Jan ETF,Cboe BZX,False,False,,,ETF
 JANX,"Janux Therapeutics, Inc.",Nasdaq,False,False,,,Acción
 JANZ,TrueShares Structured Outcome (January) ETF,Cboe BZX,False,False,,,ETF
 JAPN,Horizon Kinetics Japan Owner Operator ETF,Nasdaq,False,False,,,ETF
-JATT,JATT II Acquisition Corp,Nasdaq,False,False,,,Acción
 JAVA,JPMorgan Active Value ETF,NYSE Arca,False,False,,,ETF
 JAZZ,Jazz Pharmaceuticals plc,Nasdaq,False,False,,,Acción
 JBBB,Janus Henderson B-BBB CLO ETF,Cboe BZX,False,False,,,ETF
@@ -6265,7 +6266,6 @@ KYN,"Kayne Anderson Energy Infrastructure Fund, Inc.",NYSE,False,False,,,Acción
 KYNB,"Kyntra Bio, Inc.",Nasdaq,False,False,,,Acción
 KYTX,"Kyverna Therapeutics, Inc.",Nasdaq,False,False,,,Acción
 KZIA,Kazia Therapeutics Limited,Nasdaq,False,False,,,Acción
-LAB,Standard BioTools Inc.,Nasdaq,False,False,,,Acción
 LABD,Direxion Daily S&P Biotech Bear 3X ETF,NYSE Arca,False,False,,,ETF
 LABT,Lakewood-Amedex Biotherapeutics Inc.,Nasdaq,False,False,,,Acción
 LABU,Direxion Daily S&P Biotech Bull 3X ETF,NYSE Arca,False,False,,,ETF
@@ -8864,6 +8864,7 @@ RISN,Inspire Capital Appreciation ETF,NYSE Arca,False,False,,,ETF
 RISR,FolioBeyond Alternative Income and Interest Rate Hedge ETF,NYSE Arca,False,False,,,ETF
 RITA,ETFB Green SRI REITs ETF,NYSE Arca,False,False,,,ETF
 RITM,Rithm Capital Corp.,NYSE,False,False,,,Acción
+RITR,Reitar Logtech Holdings Limited,Nasdaq,False,False,,,Acción
 RIV,"RiverNorth Opportunities Fund, Inc.",NYSE,False,False,,,Acción
 RIVC,Corgi RIVN 2x Daily ETF,Cboe BZX,False,False,,,ETF
 RIVN,"Rivian Automotive, Inc.",Nasdaq,False,False,,,Acción
@@ -10359,6 +10360,7 @@ TRIN,Trinity Capital Inc.,NYSE,False,False,,,Acción
 TRIO,MC Trio Equity Buffered ETF,Cboe BZX,False,False,,,ETF
 TRIP,"TripAdvisor, Inc.",Nasdaq,False,False,,,Acción
 TRLL,Direxion Trillions ETF,NYSE Arca,False,False,,,ETF
+TRLN,"Treeline Biosciences, Inc.",Nasdaq,False,False,,,Acción
 TRLV,Trulieve Cannabis Corp. Subordinate Voting Shares,NYSE,False,False,,,Acción
 TRMD,TORM plc,Nasdaq,False,False,,,Acción
 TRMK,Trustmark Corporation,Nasdaq,False,False,,,Acción
