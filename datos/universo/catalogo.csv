@@ -1488,7 +1488,6 @@ ALGT,Allegiant Travel Company,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 ALH,Alliance Laundry Holdings Inc.,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 ALHC,"Alignment Healthcare, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 ALIL,Argent Focused Small Cap ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
-ALIS,Calisa Acquisition Corp,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 ALIT,"Alight, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 ALK,"Alaska Air Group, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 ALKS,Alkermes plc,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
@@ -2298,6 +2297,7 @@ BIT,BlackRock Multi-Sector Income Trust,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 BITA,iShares Bitcoin Premium Income ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 BITB,Bitwise Bitcoin ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 BITC,Bitwise Trendwise Bitcoin and Treasuries Rotation Strategy ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
+BITH,3x Bitcoin ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 BITI,ProShares Short Bitcoin ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 BITO,ProShares Bitcoin ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 BITQ,Bitwise Crypto Industry Innovators ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
@@ -2651,7 +2651,6 @@ BULL,Webull Corporation,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 BULZ,MicroSectors FANG & Innovation 3x Leveraged ETN,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 BUR,Burford Capital Limited,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 BURL,"Burlington Stores, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
-BURU,"Nuburu, Inc.",EE. UU.,NYSE American,Acción,,Nasdaq y NYSE
 BUSA,Brandes U.S. Value ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 BUSE,First Busey Corporation,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 BUSM,EA Bridgeway Ultra-Small Company Market ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
@@ -2672,6 +2671,7 @@ BW,"Babcock & Wilcox Enterprises, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 BWA,BorgWarner Inc.,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 BWAY,BrainsWay Ltd.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 BWB,"Bridgewater Bancshares, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
+BWEM,Brickworks Extended Market ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 BWEN,"Broadwind, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 BWET,Breakwave Tanker Shipping ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 BWFG,"Bankwell Financial Group, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
@@ -2780,6 +2780,7 @@ CATO,Cato Corporation (The),EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 CATX,"Perspective Therapeutics, Inc.",EE. UU.,NYSE American,Acción,,Nasdaq y NYSE
 CATY,Cathay General Bancorp,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 CAUG,Corgi U.S. Equities 15% Structured Buffer ETF - August Series,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
+CAV,VanEck California 0-5 Year Muni Ladder ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 CAVA,"CAVA Group, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 CAYN,Calamos Least-Of Autocallable Income ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 CBAN,"Colony Bankcorp, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
@@ -3458,9 +3459,11 @@ CWB,State Street SPDR Bloomberg Convertible Securities ETF,EE. UU.,NYSE Arca,ETF
 CWBC,Community West Bancshares,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 CWD,CaliberCos Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 CWEB,Direxion Daily CSI China Internet Index Bull 2X ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
+CWEM,Causeway Emerging Markets Equity ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 CWEN,"Clearway Energy, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 CWH,"Camping World Holdings, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 CWI,State Street SPDR MSCI ACWI ex-US ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
+CWIE,Causeway International Equity ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 CWK,Cushman & Wakefield Ltd.,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 CWPD,CWP Premium Dividend ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 CWPG,CWP Premium Growth ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
@@ -4316,6 +4319,7 @@ ETHA,iShares Ethereum Trust ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 ETHB,iShares Staked Ethereum Trust ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 ETHD,ProShares UltraShort Ether ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 ETHE,Grayscale Ethereum Staking ETF Shares,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
+ETHK,3x Ether ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 ETHO,Amplify Etho Climate Leadership U.S. ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 ETHT,ProShares Ultra Ether ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 ETHU,2x Ether ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
@@ -5088,7 +5092,6 @@ GBC,"Georgia Banking Company, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 GBCI,"Glacier Bancorp, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 GBDC,"Golub Capital BDC, Inc. - Closed End Fund",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 GBFH,GBank Financial Holdings Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
-GBHI,Gabelli High Income ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 GBIL,Goldman Sachs Access Treasury 0-1 Year ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 GBLI,"Global Indemnity Group, LLC",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 GBND,Goldman Sachs Core Bond ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
@@ -5254,6 +5257,7 @@ GLDG,GoldMining Inc.,EE. UU.,NYSE American,Acción,,Nasdaq y NYSE
 GLDI,"ETRACS Gold Shares Covered Call ETNs due February 2, 2033",EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 GLDM,SPDR Gold MiniShares Trust,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 GLDN,Nicholas Gold Income ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
+GLDU,3x Gold ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 GLDW,Roundhill Gold WeeklyPay ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 GLE,Global Engine Group Holding Limited,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 GLED,GalaxyEdge Acquisition Corporation,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
@@ -5492,6 +5496,7 @@ GUSH,Direxion Daily S&P Oil & Gas Exp. & Prod. Bull 2X ETF,EE. UU.,NYSE Arca,ETF
 GUT,Gabelli Utility Trust (The),EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 GUTS,"Fractyl Health, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 GVA,Granite Construction Incorporated,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
+GVAI,Goodvision AI Holding Limited,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 GVAL,Cambria Global Value ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 GVH,Globavend Holdings Limited - Ord Shares,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 GVI,iShares Intermediate Government/Credit Bond ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
@@ -6206,7 +6211,6 @@ INTT,inTest Corporation,EE. UU.,NYSE American,Acción,,Nasdaq y NYSE
 INTW,GraniteShares 2x Long INTC Daily ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 INTZ,Intrusion Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 INUV,"Inuvo, Inc.",EE. UU.,NYSE American,Acción,,Nasdaq y NYSE
-INV,"Innventure, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 INVA,"Innoviva, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 INVE,"INVE Technologies, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 INVG,GMO Systematic Investment Grade Credit ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
@@ -7782,6 +7786,7 @@ NASA,Tema Space Innovators ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 NATL,NCR Atleos Corporation,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 NATO,Themes Transatlantic Defense ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 NATR,"Nature's Sunshine Products, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
+NATX,3x Natural Gas ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 NAUG,Innovator Growth-100 Power Buffer ETF - August,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 NAUT,"Nautilus Biotechnology, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 NAVI,"Navient Holdings, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
@@ -8186,6 +8191,7 @@ NYM,AB New York Intermediate Municipal ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 NYNY,Corgi NYC Based ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 NYSX,Global X NYSE 100 ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 NYT,New York Times Company (The),EE. UU.,NYSE,Acción,,Nasdaq y NYSE
+NYV,VanEck New York 0-5 Year Muni Ladder ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 NYXH,Nyxoah SA,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 NYYY,xETFs NVDA Daily Income ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 NZAC,State Street SPDR MSCI ACWI Climate Paris Aligned ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
@@ -8282,6 +8288,7 @@ OILD,MicroSectors Oil & Gas Exp. & Prod. -3x Inverse Leveraged ETN,EE. UU.,NYSE 
 OILK,ProShares K-1 Free Crude Oil ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 OILT,Texas Capital Texas Oil Index ETF,EE. UU.,Otra,ETF,,ETF de EE. UU.
 OILU,MicroSectors Oil & Gas Exp. & Prod. 3x Leveraged ETN,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
+OILY,3x Crude Oil ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 OIM,OneIM Acquisition Corp.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 OIO,OIO Group,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 OIS,"Oil States International, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
@@ -8862,6 +8869,7 @@ PRCS,Parnassus Core Select ETF,EE. UU.,NYSE,ETF,,ETF de EE. UU.
 PRCT,PROCEPT BioRobotics Corporation,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 PRDO,Perdoceo Education Corporation,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 PRE,Prenetics Global Limited,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
+PREI,PGIM US Real Estate ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 PRF,Invesco RAFI US 1000 ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 PRFX,PRF Technologies Ltd.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 PRFZ,Invesco RAFI US 1500 Small-Mid ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
@@ -9334,7 +9342,6 @@ REET,iShares Global REIT ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 REF,Reformation Inc.,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 REFA,Columbia Research Enhanced International Equity ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 REFI,"Chicago Atlantic Real Estate Finance, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
-REFR,Research Frontiers Incorporated,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 REGL,ProShares S&P MidCap 400 Dividend Aristocrats ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 REGS,Columbia Large Cap Growth ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 REI,"Ring Energy, Inc.",EE. UU.,NYSE American,Acción,,Nasdaq y NYSE
@@ -10042,6 +10049,7 @@ SLSR,Solaris Resources Inc.,EE. UU.,NYSE American,Acción,,Nasdaq y NYSE
 SLTY,YieldMax Ultra Short Option Income Strategy ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 SLV,iShares Silver Trust,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 SLVI,NEOS Silver High Income ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
+SLVK,3x Silver ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 SLVM,Sylvamo Corporation,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 SLVO,"ETRACS Silver Shares Covered Call ETNs due April 21, 2033",EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 SLVP,iShares MSCI Global Silver and Metals Miners ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
@@ -11606,6 +11614,7 @@ VUSB,Vanguard Ultra-Short Bond ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 VUSE,Vident U.S. Equity Strategy ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 VUSG,Vanguard Wellington U.S. Growth Active ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 VUSI,Voya Ultra Short Income ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
+VUSM,Vanguard U.S. Small-Mid Cap Active ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 VUSV,Vanguard Wellington U.S. Value Active ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 VUZI,Vuzix Corporation,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 VV,Vanguard Morningstar Large-Cap ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
@@ -12341,7 +12350,6 @@ ZYN,PTL LTD,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 9988.HK,Alibaba Group,Hong Kong,Hong Kong,Acción,Commerce & Industry,Hang Seng
 9992.HK,Pop Mart,Hong Kong,Hong Kong,Acción,Commerce & Industry,Hang Seng
 9999.HK,NetEase,Hong Kong,Hong Kong,Acción,Commerce & Industry,Hang Seng
-A2A.MI,A2A,Italia,Borsa Italiana,Acción,Utilities,FTSE MIB
 AAF.L,Airtel Africa,Reino Unido,Londres,Acción,Telecommunications Service Providers,FTSE 100
 AAL.L,Anglo American plc,Reino Unido,Londres,Acción,Industrial Metals and Mining,FTSE 100
 ABBN.SW,ABB Ltd,Suiza,SIX Suiza,Acción,Industrials,SMI
@@ -12367,7 +12375,6 @@ AKZA.AS,AkzoNobel,Países Bajos,Euronext Ámsterdam,Acción,Basic Materials,AEX
 ALC.SW,Alcon Inc,Suiza,SIX Suiza,Acción,Health care,SMI
 ALV.DE,Allianz,Alemania,Xetra,Acción,Financial Services,DAX|Euro Stoxx 50
 ALW.L,Alliance Witan,Reino Unido,Londres,Acción,Closed End Investments,FTSE 100
-AMP.MI,Amplifon,Italia,Borsa Italiana,Acción,Health Care,FTSE MIB
 AMRZ.SW,Amrize AG,Suiza,SIX Suiza,Acción,Materials,SMI
 AMS.MC,Amadeus IT Group,España,BME Madrid,Acción,Tourism,IBEX 35
 ANA.MC,Acciona,España,BME Madrid,Acción,Construction,IBEX 35
@@ -12380,13 +12387,10 @@ ASRNL.AS,ASR Nederland,Países Bajos,Euronext Ámsterdam,Acción,Financials,AEX
 ATD.TO,Alimentation Couche-Tard Inc.,Canadá,Toronto,Acción,Consumer Cyclical,S&P/TSX 60
 AUTO.L,Autotrader Group,Reino Unido,Londres,Acción,Software and Computer Services,FTSE 100
 AV.L,Aviva,Reino Unido,Londres,Acción,Life Insurance,FTSE 100
-AVIO.MI,Avio,Italia,Borsa Italiana,Acción,Aerospace,FTSE MIB
-AZM.MI,Azimut,Italia,Borsa Italiana,Acción,Financial Services,FTSE MIB
 AZN.L,AstraZeneca,Reino Unido,Londres,Acción,"Pharmaceuticals, Biotechnology and Marijuana Producers",FTSE 100
 BA.L,BAE Systems,Reino Unido,Londres,Acción,Aerospace and Defense,FTSE 100
 BAB.L,Babcock International,Reino Unido,Londres,Acción,Aerospace and Defense,FTSE 100
 BAM.TO,Brookfield Asset Management Ltd.,Canadá,Toronto,Acción,Financial Services,S&P/TSX 60
-BAMI.MI,Banco BPM,Italia,Borsa Italiana,Acción,Banks,FTSE MIB
 BARC.L,Barclays,Reino Unido,Londres,Acción,Banks,FTSE 100
 BAS.DE,BASF,Alemania,Xetra,Acción,Chemicals,DAX|Euro Stoxx 50
 BATS.L,British American Tobacco,Reino Unido,Londres,Acción,Tobacco,FTSE 100
@@ -12394,18 +12398,14 @@ BAYN.DE,Bayer,Alemania,Xetra,Acción,Pharmaceuticals,DAX|Euro Stoxx 50
 BBOX.L,Tritax Big Box REIT,Reino Unido,Londres,Acción,Real Estate Investment Trusts,FTSE 100
 BBVA.MC,BBVA,España,BME Madrid,Acción,Financials,Euro Stoxx 50|IBEX 35
 BBY.L,Balfour Beatty,Reino Unido,Londres,Acción,Construction and Materials,FTSE 100
-BC.MI,Brunello Cucinelli,Italia,Borsa Italiana,Acción,Consumer Products and Services,FTSE MIB
 BCE.TO,BCE Inc.,Canadá,Toronto,Acción,Communication Services,S&P/TSX 60
 BEI.DE,Beiersdorf,Alemania,Xetra,Acción,Consumer goods,DAX
 BESI.AS,BE Semiconductors,Países Bajos,Euronext Ámsterdam,Acción,Technology,AEX
 BGEO.L,Lion Finance Group,Reino Unido,Londres,Acción,Banks,FTSE 100
-BGN.MI,Banca Generali,Italia,Borsa Italiana,Acción,Banks,FTSE MIB
 BIP-UN.TO,Brookfield Infrastructure Partners L.P.,Canadá,Toronto,Acción,Utilities,S&P/TSX 60
 BKT.MC,Bankinter,España,BME Madrid,Acción,Financial Services,IBEX 35
 BLND.L,British Land,Reino Unido,Londres,Acción,Real Estate Investment Trusts,FTSE 100
-BMED.MI,Banca Mediolanum,Italia,Borsa Italiana,Acción,Financial Services,FTSE MIB
 BMO.TO,Bank of Montreal,Canadá,Toronto,Acción,Financial Services,S&P/TSX 60
-BMPS.MI,Banca Monte dei Paschi di Siena,Italia,Borsa Italiana,Acción,Banks,FTSE MIB
 BMW.DE,BMW,Alemania,Xetra,Acción,Automotive,DAX|Euro Stoxx 50
 BN.PA,Danone,Francia,Euronext París,Acción,Consumer Defensive,CAC 40|Euro Stoxx 50
 BN.TO,Brookfield Corporation,Canadá,Toronto,Acción,Financial Services,S&P/TSX 60
@@ -12414,12 +12414,10 @@ BNR.DE,Brenntag,Alemania,Xetra,Acción,Distribution,DAX
 BNS.TO,Bank of Nova Scotia,Canadá,Toronto,Acción,Financial Services,S&P/TSX 60
 BNZL.L,Bunzl,Reino Unido,Londres,Acción,General Industrials,FTSE 100
 BP.L,BP,Reino Unido,Londres,Acción,Non-Renewable Energy,FTSE 100
-BPE.MI,BPER Banca,Italia,Borsa Italiana,Acción,Banks,FTSE MIB
 BRBY.L,Burberry Group,Reino Unido,Londres,Acción,Personal Goods,FTSE 100
 BT-A.L,BT Group,Reino Unido,Londres,Acción,Telecommunications Service Providers,FTSE 100
 BTRW.L,Barratt Redrow,Reino Unido,Londres,Acción,Household Goods and Home Construction,FTSE 100
 BVI.PA,Bureau Veritas,Francia,Euronext París,Acción,Industrials,CAC 40
-BZU.MI,Buzzi,Italia,Borsa Italiana,Acción,Construction and Materials,FTSE MIB
 CA.PA,Carrefour,Francia,Euronext París,Acción,Consumer Defensive,CAC 40
 CABK.MC,CaixaBank,España,BME Madrid,Acción,Financial Services,IBEX 35
 CAE.TO,CAE Inc.,Canadá,Toronto,Acción,Industrials,S&P/TSX 60
@@ -12441,7 +12439,6 @@ COL.MC,Inmobiliaria Colonial,España,BME Madrid,Acción,Real Estate,IBEX 35
 CON.DE,Continental,Alemania,Xetra,Acción,Automotive,DAX
 CP.TO,Canadian Pacific Kansas City Limited,Canadá,Toronto,Acción,Industrials,S&P/TSX 60
 CPG.L,Compass Group,Reino Unido,Londres,Acción,Consumer Services,FTSE 100
-CPR.MI,Campari,Italia,Borsa Italiana,Acción,"Food, Beverage and Tobacco",FTSE MIB
 CRDA.L,Croda International,Reino Unido,Londres,Acción,Chemicals,FTSE 100
 CS.PA,Axa,Francia,Euronext París,Acción,Financial Services,CAC 40|Euro Stoxx 50
 CSU.TO,Constellation Software Inc.,Canadá,Toronto,Acción,Information Technology,S&P/TSX 60
@@ -12466,10 +12463,10 @@ ELE.MC,Endesa,España,BME Madrid,Acción,Energy,IBEX 35
 EMA.TO,Emera Incorporated,Canadá,Toronto,Acción,Utilities,S&P/TSX 60
 EN.PA,Bouygues,Francia,Euronext París,Acción,Industrials,CAC 40
 ENB.TO,Enbridge Inc.,Canadá,Toronto,Acción,Energy,S&P/TSX 60
-ENEL.MI,Enel,Italia,Borsa Italiana,Acción,Utilities,Euro Stoxx 50|FTSE MIB
+ENEL.MI,Enel,Italia,Borsa Italiana,Acción,Utilities,Euro Stoxx 50
 ENG.MC,Enagás,España,BME Madrid,Acción,Energy,IBEX 35
 ENGI.PA,Engie,Francia,Euronext París,Acción,Utilities,CAC 40|Euro Stoxx 50
-ENI.MI,Eni,Italia,Borsa Italiana,Acción,Energy,Euro Stoxx 50|FTSE MIB
+ENI.MI,Eni,Italia,Borsa Italiana,Acción,Energy,Euro Stoxx 50
 ENR.DE,Siemens Energy,Alemania,Xetra,Acción,Energy technology,DAX|Euro Stoxx 50
 ENX.PA,Euronext,Francia,Euronext París,Acción,Financial Services,CAC 40
 EOAN.DE,E.ON,Alemania,Xetra,Acción,Utilities,DAX
@@ -12477,9 +12474,7 @@ ERF.PA,Eurofins Scientific,Francia,Euronext París,Acción,Healthcare,CAC 40
 EXO.AS,Exor,Países Bajos,Euronext Ámsterdam,Acción,Financials,AEX
 EXPN.L,Experian,Reino Unido,Londres,Acción,Industrial Support Services,FTSE 100
 EZJ.L,EasyJet,Reino Unido,Londres,Acción,Travel and Leisure,FTSE 100
-FBK.MI,FinecoBank,Italia,Borsa Italiana,Acción,Banks,FTSE MIB
 FCIT.L,F & C Investment Trust,Reino Unido,Londres,Acción,Closed End Investments,FTSE 100
-FCT.MI,Fincantieri,Italia,Borsa Italiana,Acción,Shipbuilding,FTSE MIB
 FDR.MC,Fluidra,España,BME Madrid,Acción,Manufacturing,IBEX 35
 FER.MC,Ferrovial,España,BME Madrid,Acción,Infrastructure,IBEX 35
 FFH.TO,Fairfax Financial Holdings Limited,Canadá,Toronto,Acción,Financial Services,S&P/TSX 60
@@ -12491,7 +12486,6 @@ FRE.DE,Fresenius,Alemania,Xetra,Acción,Healthcare,DAX
 FRES.L,Fresnillo plc,Reino Unido,Londres,Acción,Precious Metals and Mining,FTSE 100
 FSV.TO,FirstService Corporation,Canadá,Toronto,Acción,Real Estate,S&P/TSX 60
 FTS.TO,Fortis Inc.,Canadá,Toronto,Acción,Utilities,S&P/TSX 60
-G.MI,Generali,Italia,Borsa Italiana,Acción,Insurance,FTSE MIB
 G1A.DE,GEA Group,Alemania,Xetra,Acción,Mechanical Engineering,DAX
 G24.DE,Scout24,Alemania,Xetra,Acción,E-Commerce,DAX
 GALD.SW,Galderma,Suiza,SIX Suiza,Acción,Healthcare,SMI
@@ -12508,7 +12502,6 @@ H.TO,Hydro One Limited,Canadá,Toronto,Acción,Utilities,S&P/TSX 60
 HEI.DE,Heidelberg Materials,Alemania,Xetra,Acción,Construction Materials,DAX
 HEIA.AS,Heineken,Países Bajos,Euronext Ámsterdam,Acción,Consumer Staples,AEX
 HEN3.DE,Henkel,Alemania,Xetra,Acción,Consumer Goods,DAX
-HER.MI,Hera,Italia,Borsa Italiana,Acción,Utilities,FTSE MIB
 HLMA.L,Halma plc,Reino Unido,Londres,Acción,Electronic and Electrical Equipment,FTSE 100
 HLN.L,Haleon,Reino Unido,Londres,Acción,"Pharmaceuticals, Biotechnology and Marijuana Producers",FTSE 100
 HNR1.DE,Hannover Re,Alemania,Xetra,Acción,Insurance,DAX
@@ -12524,7 +12517,6 @@ ICG.L,ICG,Reino Unido,Londres,Acción,Investment Banking and Brokerage Services,
 IDR.MC,Indra,España,BME Madrid,Acción,Information Technology,IBEX 35
 IFC.TO,Intact Financial Corporation,Canadá,Toronto,Acción,Financial Services,S&P/TSX 60
 IFX.DE,Infineon Technologies,Alemania,Xetra,Acción,Technology,DAX|Euro Stoxx 50
-IG.MI,Italgas,Italia,Borsa Italiana,Acción,Utilities,FTSE MIB
 IGG.L,IG Group,Reino Unido,Londres,Acción,Investment Banking and Brokerage Services,FTSE 100
 IHG.L,IHG Hotels & Resorts,Reino Unido,Londres,Acción,Travel and Leisure,FTSE 100
 III.L,3i,Reino Unido,Londres,Acción,Investment Banking and Brokerage Services,FTSE 100
@@ -12535,8 +12527,7 @@ IMO.TO,Imperial Oil Limited,Canadá,Toronto,Acción,Energy,S&P/TSX 60
 INF.L,Informa,Reino Unido,Londres,Acción,Media,FTSE 100
 INGA.AS,ING Group,Países Bajos,Euronext Ámsterdam,Acción,Financials,Euro Stoxx 50|AEX
 INVP.L,Investec,Reino Unido,Londres,Acción,Banks,FTSE 100
-INW.MI,INWIT,Italia,Borsa Italiana,Acción,Telecommunications,FTSE MIB
-ISP.MI,Intesa Sanpaolo,Italia,Borsa Italiana,Acción,Financials,Euro Stoxx 50|FTSE MIB
+ISP.MI,Intesa Sanpaolo,Italia,Borsa Italiana,Acción,Financials,Euro Stoxx 50
 ITH.L,Ithaca Energy,Reino Unido,Londres,Acción,Non-Renewable Energy,FTSE 100
 ITRK.L,Intertek,Reino Unido,Londres,Acción,Industrial Support Services,FTSE 100
 ITX.MC,Inditex,España,BME Madrid,Acción,Consumer Discretionary,Euro Stoxx 50|IBEX 35
@@ -12547,7 +12538,6 @@ KGF.L,Kingfisher plc,Reino Unido,Londres,Acción,Retailers,FTSE 100
 KPN.AS,KPN,Países Bajos,Euronext Ámsterdam,Acción,Telecommunications,AEX
 L.TO,Loblaw Companies Limited,Canadá,Toronto,Acción,Consumer Staples,S&P/TSX 60
 LAND.L,Land Securities,Reino Unido,Londres,Acción,Real Estate Investment Trusts,FTSE 100
-LDO.MI,Leonardo,Italia,Borsa Italiana,Acción,Industrial Goods and Services,FTSE MIB
 LGEN.L,Legal & General,Reino Unido,Londres,Acción,Life Insurance,FTSE 100
 LLOY.L,Lloyds Banking Group,Reino Unido,Londres,Acción,Banks,FTSE 100
 LMP.L,LondonMetric Property,Reino Unido,Londres,Acción,Real Estate Investment Trusts,FTSE 100
@@ -12556,9 +12546,7 @@ LOGN.SW,Logitech International SA,Suiza,SIX Suiza,Acción,Information technology
 LONN.SW,Lonza Group AG,Suiza,SIX Suiza,Acción,Healthcare,SMI
 LR.PA,Legrand,Francia,Euronext París,Acción,Industrials,CAC 40
 LSEG.L,London Stock Exchange Group,Reino Unido,Londres,Acción,Finance and Credit Services,FTSE 100
-LTMC.MI,Lottomatica Group,Italia,Borsa Italiana,Acción,Gambling,FTSE MIB
 MAP.MC,Mapfre,España,BME Madrid,Acción,Insurance,IBEX 35
-MB.MI,Mediobanca,Italia,Borsa Italiana,Acción,Banks,FTSE MIB
 MBG.DE,Mercedes-Benz Group,Alemania,Xetra,Acción,Automotive,DAX|Euro Stoxx 50
 MC.PA,LVMH,Francia,Euronext París,Acción,Consumer Cyclical,CAC 40|Euro Stoxx 50
 MFC.TO,Manulife Financial Corporation,Canadá,Toronto,Acción,Financial Services,S&P/TSX 60
@@ -12566,7 +12554,6 @@ MG.TO,Magna International Inc.,Canadá,Toronto,Acción,Consumer Cyclical,S&P/TSX
 MKS.L,Marks & Spencer,Reino Unido,Londres,Acción,"Personal Care, Drug and Grocery Stores",FTSE 100
 ML.PA,Michelin,Francia,Euronext París,Acción,Industrials,CAC 40
 MNG.L,M&G,Reino Unido,Londres,Acción,Investment Banking and Brokerage Services,FTSE 100
-MONC.MI,Moncler,Italia,Borsa Italiana,Acción,Consumer Products and Services,FTSE MIB
 MRK.DE,Merck,Alemania,Xetra,Acción,Pharmaceuticals,DAX
 MRL.MC,Merlin Properties,España,BME Madrid,Acción,Real Estate,IBEX 35
 MRO.L,Melrose Industries,Reino Unido,Londres,Acción,Aerospace and Defense,FTSE 100
@@ -12578,7 +12565,6 @@ MTX.DE,MTU Aero Engines,Alemania,Xetra,Acción,Aerospace & Defence,DAX
 MUV2.DE,Munich Re,Alemania,Xetra,Acción,Financial Services,DAX|Euro Stoxx 50
 NDA-FI.HE,Nordea,Finlandia,Nasdaq Helsinki,Acción,Financials,Euro Stoxx 50
 NESN.SW,Nestlé SA,Suiza,SIX Suiza,Acción,Retail staples,SMI
-NEXI.MI,Nexi,Italia,Borsa Italiana,Acción,Industrial Goods and Services,FTSE MIB
 NG.L,National Grid plc,Reino Unido,Londres,Acción,"Gas, Water and Multi-utilities",FTSE 100
 NN.AS,NN Group,Países Bajos,Euronext Ámsterdam,Acción,Financials,AEX
 NOKIA.HE,Nokia,Finlandia,Nasdaq Helsinki,Acción,Information Technology,Euro Stoxx 50
@@ -12594,20 +12580,17 @@ PAH3.DE,Porsche SE,Alemania,Xetra,Acción,Automotive,DAX
 PCT.L,Polar Capital Technology Trust,Reino Unido,Londres,Acción,Closed End Investments,FTSE 100
 PGHN.SW,Partners Group Holding AG,Suiza,SIX Suiza,Acción,Financials,SMI
 PHIA.AS,Philips,Países Bajos,Euronext Ámsterdam,Acción,Health Care,AEX
-PIRC.MI,Pirelli & C.,Italia,Borsa Italiana,Acción,Automobiles and Parts,FTSE MIB
 POW.TO,Power Corporation of Canada,Canadá,Toronto,Acción,Financial Services,S&P/TSX 60
 PPL.TO,Pembina Pipeline Corporation,Canadá,Toronto,Acción,Energy,S&P/TSX 60
 PRU.L,Prudential plc,Reino Unido,Londres,Acción,Life Insurance,FTSE 100
 PRX.AS,Prosus,Países Bajos,Euronext Ámsterdam,Acción,Consumer Discretionary,Euro Stoxx 50|AEX
-PRY.MI,Prysmian,Italia,Borsa Italiana,Acción,Industrial Goods and Services,FTSE MIB
 PSH.L,Pershing Square Holdings,Reino Unido,Londres,Acción,Closed End Investments,FTSE 100
 PSON.L,Pearson plc,Reino Unido,Londres,Acción,Media,FTSE 100
-PST.MI,Poste italiane,Italia,Borsa Italiana,Acción,Financial Services,FTSE MIB
 PUB.PA,Publicis,Francia,Euronext París,Acción,Communication Services,CAC 40
 PUIG.MC,Puig,España,BME Madrid,Acción,Clothes and Cosmetics,IBEX 35
 QIA.DE,Qiagen,Alemania,Xetra,Acción,Biotech,DAX
 QSR.TO,Restaurant Brands International Inc.,Canadá,Toronto,Acción,Consumer Cyclical,S&P/TSX 60
-RACE.MI,Ferrari,Italia,Borsa Italiana,Acción,Consumer Discretionary,Euro Stoxx 50|FTSE MIB
+RACE.MI,Ferrari,Italia,Borsa Italiana,Acción,Consumer Discretionary,Euro Stoxx 50
 RAND.AS,Randstad,Países Bajos,Euronext Ámsterdam,Acción,Industrials,AEX
 RCI-B.TO,Rogers Communications Inc.,Canadá,Toronto,Acción,Communication Services,S&P/TSX 60
 RED.MC,Redeia Corporación,España,BME Madrid,Acción,Energy,IBEX 35
@@ -12651,16 +12634,12 @@ SLR.MC,Solaria,España,BME Madrid,Acción,Solar Energy,IBEX 35
 SMIN.L,Smiths Group,Reino Unido,Londres,Acción,General Industrials,FTSE 100
 SMT.L,Scottish Mortgage Investment Trust,Reino Unido,Londres,Acción,Closed End Investments,FTSE 100
 SN.L,Smith & Nephew,Reino Unido,Londres,Acción,Medical Equipment and Services,FTSE 100
-SPM.MI,Saipem,Italia,Borsa Italiana,Acción,Energy,FTSE MIB
 SPX.L,Spirax Group,Reino Unido,Londres,Acción,Industrial Engineering,FTSE 100
 SREN.SW,Swiss Reinsurance Company Ltd,Suiza,SIX Suiza,Acción,Financials,SMI
-SRG.MI,Snam,Italia,Borsa Italiana,Acción,Energy,FTSE MIB
 SSE.L,SSE plc,Reino Unido,Londres,Acción,Electricity,FTSE 100
 STAN.L,Standard Chartered,Reino Unido,Londres,Acción,Banks,FTSE 100
 STJ.L,St. James's Place,Reino Unido,Londres,Acción,Investment Banking and Brokerage Services,FTSE 100
-STLAM.MI,Stellantis,Italia,Borsa Italiana,Acción,Automobiles and Parts,FTSE MIB
 STLAP.PA,Stellantis,Francia,Euronext París,Acción,Consumer Cyclical,CAC 40
-STMMI.MI,STMicroelectronics,Italia,Borsa Italiana,Acción,Technology,FTSE MIB
 STMPA.PA,STMicroelectronics,Francia,Euronext París,Acción,Technology,CAC 40
 SU.PA,Schneider Electric,Francia,Euronext París,Acción,Industrials,CAC 40|Euro Stoxx 50
 SU.TO,Suncor Energy Inc.,Canadá,Toronto,Acción,Energy,S&P/TSX 60
@@ -12670,22 +12649,17 @@ T.TO,Telus Corporation,Canadá,Toronto,Acción,Communication Services,S&P/TSX 60
 TD.TO,Toronto-Dominion Bank,Canadá,Toronto,Acción,Financial Services,S&P/TSX 60
 TECK-B.TO,Teck Resources Limited,Canadá,Toronto,Acción,Basic Materials,S&P/TSX 60
 TEF.MC,Telefónica,España,BME Madrid,Acción,Telecommunications,IBEX 35
-TEN.MI,Tenaris,Italia,Borsa Italiana,Acción,Energy,FTSE MIB
-TIT.MI,Telecom Italia,Italia,Borsa Italiana,Acción,Telecommunications,FTSE MIB
 TOU.TO,Tourmaline Oil Corp.,Canadá,Toronto,Acción,Energy,S&P/TSX 60
-TPRO.MI,Technoprobe,Italia,Borsa Italiana,Acción,Technology,FTSE MIB
 TRI.TO,Thomson Reuters Corporation,Canadá,Toronto,Acción,Industrials,S&P/TSX 60
-TRN.MI,Terna,Italia,Borsa Italiana,Acción,Utilities,FTSE MIB
 TRP.TO,TC Energy Corporation,Canadá,Toronto,Acción,Energy,S&P/TSX 60
 TSCO.L,Tesco,Reino Unido,Londres,Acción,"Personal Care, Drug and Grocery Stores",FTSE 100
 TTE.PA,TotalEnergies,Francia,Euronext París,Acción,Energy,CAC 40|Euro Stoxx 50
 UBSG.SW,UBS Group AG,Suiza,SIX Suiza,Acción,Financials,SMI
-UCG.MI,UniCredit,Italia,Borsa Italiana,Acción,Financials,Euro Stoxx 50|FTSE MIB
+UCG.MI,UniCredit,Italia,Borsa Italiana,Acción,Financials,Euro Stoxx 50
 ULVR.L,Unilever,Reino Unido,Londres,Acción,"Personal Care, Drug and Grocery Stores",FTSE 100
 UMG.AS,Universal Music Group,Países Bajos,Euronext Ámsterdam,Acción,Consumer Discretionary,AEX
 UNA.AS,Unilever,Países Bajos,Euronext Ámsterdam,Acción,Consumer Staples,AEX
 UNI.MC,Unicaja,España,BME Madrid,Acción,Financial Services,IBEX 35
-UNI.MI,Unipol,Italia,Borsa Italiana,Acción,Insurance,FTSE MIB
 URW.PA,Unibail-Rodamco-Westfield,Francia,Euronext París,Acción,Real Estate,CAC 40
 UU.L,United Utilities,Reino Unido,Londres,Acción,"Gas, Water and Multi-utilities",FTSE 100
 VIE.PA,Veolia,Francia,Euronext París,Acción,Industrials,CAC 40
