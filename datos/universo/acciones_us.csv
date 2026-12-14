@@ -553,6 +553,7 @@ AAPW,Roundhill AAPL WeeklyPay ETF,Cboe BZX,False,False,,,ETF
 AAPX,T-Rex 2X Long Apple Daily Target ETF,Cboe BZX,False,False,,,ETF
 AAPY,Kurv Yield Premium Strategy Apple (AAPL) ETF,Cboe BZX,False,False,,,ETF
 AARD,"Aardvark Therapeutics, Inc.",Nasdaq,False,False,,,Acción
+AASE,Agassi Sports Entertainment Corp.,Nasdaq,False,False,,,Acción
 AAT,"American Assets Trust, Inc.",NYSE,False,False,,,Acción
 AAUA,Alpha Architect US Equity 3 ETF,Cboe BZX,False,False,,,ETF
 AAUB,Alpha Architect US Equity 4 ETF,Nasdaq,False,False,,,ETF
@@ -1355,6 +1356,7 @@ AVOS,Avos Global Equities ETF,Nasdaq,False,False,,,ETF
 AVPT,"AvePoint, Inc.",Nasdaq,False,False,,,Acción
 AVR,Anteris Technologies Global Corp.,Nasdaq,False,False,,,Acción
 AVRE,Avantis Real Estate ETF,NYSE Arca,False,False,,,ETF
+AVRX,"Avere Therapeutics, Inc.",Nasdaq,False,False,,,Acción
 AVRY,Avory Foundational ETF,Cboe BZX,False,False,,,ETF
 AVS,Direxion Daily AVGO Bear 1X ETF,Nasdaq,False,False,,,ETF
 AVSC,Avantis U.S Small Cap Equity ETF,NYSE Arca,False,False,,,ETF
@@ -1515,7 +1517,6 @@ BBUS,JPMorgan BetaBuilders U.S. Equity ETF,Cboe BZX,False,False,,,ETF
 BBVA,Banco Bilbao Vizcaya Argentaria S.A.,NYSE,False,False,,,Acción
 BBW,"Build-A-Bear Workshop, Inc.",NYSE,False,False,,,Acción
 BBWI,"Bath & Body Works, Inc.",NYSE,False,False,,,Acción
-BBYY,GraniteShares YieldBOOST BABA ETF,Nasdaq,False,False,,,ETF
 BC,Brunswick Corporation,NYSE,False,False,,,Acción
 BCAL,California BanCorp,Nasdaq,False,False,,,Acción
 BCAT,BlackRock Capital Allocation Term Trust,NYSE,False,False,,,Acción
@@ -2893,7 +2894,6 @@ CWS,AdvisorShares Focused Equity ETF,NYSE Arca,False,False,,,ETF
 CWST,"Casella Waste Systems, Inc.",Nasdaq,False,False,,,Acción
 CWT,Watermark Utilities,NYSE,False,False,,,Acción
 CWVX,Tradr 2X Long CRWV Daily ETF,Cboe BZX,False,False,,,ETF
-CWY,GraniteShares YieldBOOST CRWV ETF,Nasdaq,False,False,,,ETF
 CX,"Cemex, S.A.B. de C.V. Sponsored ADR",NYSE,False,False,,,Acción
 CXAI,CXApp Inc.,Nasdaq,False,False,,,Acción
 CXDO,"Crexendo, Inc.",Nasdaq,False,False,,,Acción
@@ -3144,6 +3144,7 @@ DINT,Davis Select International ETF,Cboe BZX,False,False,,,ETF
 DIOD,Diodes Incorporated,Nasdaq,False,False,,,Acción
 DIPR,Corgi Space & Satellite Communications ETF,Cboe BZX,False,False,,,ETF
 DIPS,YieldMax Short NVDA Option Income Strategy ETF,NYSE Arca,False,False,,,ETF
+DIRT,Northern Trust Rare Earth & Critical Metals ETF,Nasdaq,False,False,,,ETF
 DISK,Tema Memory ETF,NYSE Arca,False,False,,,ETF
 DISV,Dimensional International Small Cap Value ETF,Cboe BZX,False,False,,,ETF
 DIT,AMCON Distributing Company,NYSE American,False,False,,,Acción
@@ -3917,6 +3918,7 @@ FBK,FB Financial Corporation,NYSE,False,False,,,Acción
 FBL,GraniteShares 2x Long META Daily ETF,Nasdaq,False,False,,,ETF
 FBLA,"FB Bancorp, Inc.",Nasdaq,False,False,,,Acción
 FBLG,"FibroBiologics, Inc.",Nasdaq,False,False,,,Acción
+FBLL,Football Manager SPAC Inc.,Nasdaq,False,False,,,Acción
 FBNC,First Bancorp,Nasdaq,False,False,,,Acción
 FBND,Fidelity Total Bond ETF,NYSE Arca,False,False,,,ETF
 FBOT,Fidelity Disruptive Automation ETF,Nasdaq,False,False,,,ETF
@@ -3928,7 +3930,6 @@ FBUF,Fidelity Dynamic Buffered Equity ETF,Cboe BZX,False,False,,,ETF
 FBX,Corgi META 2x Daily ETF,Cboe BZX,False,False,,,ETF
 FBY,YieldMax META Option Income Strategy ETF,NYSE Arca,False,False,,,ETF
 FBYD,"Falcon's Beyond Global, Inc.",Nasdaq,False,False,,,Acción
-FBYY,GraniteShares YieldBOOST META ETF,Nasdaq,False,False,,,ETF
 FC,Franklin Covey Company,NYSE,False,False,,,Acción
 FCA,First Trust China AlphaDEX Fund,Nasdaq,False,False,,,ETF
 FCAL,First Trust California Municipal High income ETF,Nasdaq,False,False,,,ETF
@@ -4110,7 +4111,6 @@ FINT,Frontier Asset Total International Equity ETF,NYSE Arca,False,False,,,ETF
 FINV,FinVolution Group,NYSE,False,False,,,Acción
 FINW,FinWise Bancorp,Nasdaq,False,False,,,Acción
 FINX,Global X FinTech ETF,Nasdaq,False,False,,,ETF
-FINY,GraniteShares YieldBOOST Financials ETF,Nasdaq,False,False,,,ETF
 FIP,FTAI Infrastructure Inc.,Nasdaq,False,False,,,Acción
 FIRY,Firy Inc.,NYSE,False,False,,,Acción
 FISI,"Financial Institutions, Inc.",Nasdaq,False,False,,,Acción
@@ -4126,7 +4126,6 @@ FIXD,First Trust Smith Opportunistic Fixed Income ETF,Nasdaq,False,False,,,ETF
 FIXP,FolioBeyond Enhanced Fixed Income Premium ETF,NYSE Arca,False,False,,,ETF
 FIXT,TCW Core Plus Bond ETF,NYSE,False,False,,,ETF
 FIXX,Leverage Shares 2X Long FIX Daily ETF,Cboe BZX,False,False,,,ETF
-FIYY,GraniteShares YieldBOOST 20Y Treasuries ETF,Nasdaq,False,False,,,ETF
 FIZY,Fitz-Gerald Must Have Portfolio and Options Overlay ETF,NYSE Arca,False,False,,,ETF
 FIZZ,National Beverage Corp.,Nasdaq,False,False,,,Acción
 FJAN,FT Vest U.S. Equity Buffer ETF - January,Cboe BZX,False,False,,,ETF
@@ -4237,6 +4236,7 @@ FMIG,FMI Global Equity ETF,NYSE Arca,False,False,,,ETF
 FMKT,The Free Markets ETF,NYSE Arca,False,False,,,ETF
 FMN,Federated Hermes Premier Municipal Income Fund,NYSE,False,False,,,Acción
 FMNB,Farmers National Banc Corp.,Nasdaq,False,False,,,Acción
+FMND,Formind Group Inc.,Nasdaq,False,False,,,Acción
 FMNY,First Trust New York Municipal High Income ETF,NYSE Arca,False,False,,,ETF
 FMQQ,FMQQ The Next Frontier Internet ETF,NYSE Arca,False,False,,,ETF
 FMS,Fresenius Medical Care AG,NYSE,False,False,,,Acción
@@ -4941,6 +4941,7 @@ GVUS,Goldman Sachs MarketBeta Russell 1000 Value Equity ETF,NYSE Arca,False,Fals
 GWAV,"Greenwave Technology Solutions, Inc.",Nasdaq,False,False,,,Acción
 GWRE,"Guidewire Software, Inc.",NYSE,False,False,,,Acción
 GWRS,"Global Water Resources, Inc.",Nasdaq,False,False,,,Acción
+GWTT,Northern Trust US Gigawatt ETF,Nasdaq,False,False,,,ETF
 GWX,State Street SPDR S&P International Small Cap ETF,NYSE Arca,False,False,,,ETF
 GXAI,Gaxos.ai Inc.,Nasdaq,False,False,,,Acción
 GXC,State Street SPDR S&P China ETF,NYSE Arca,False,False,,,ETF
@@ -5128,7 +5129,6 @@ HMN,Horace Mann Educators Corporation,NYSE,False,False,,,Acción
 HMOP,Hartford Municipal Opportunities ETF,NYSE Arca,False,False,,,ETF
 HMR,Heidmar Maritime Holdings Corp.,Nasdaq,False,False,,,Acción
 HMY,Harmony Gold Mining Company Limited,NYSE,False,False,,,Acción
-HMYY,GraniteShares YieldBoost HIMS ETF,Nasdaq,False,False,,,ETF
 HNDL,Strategy Shares Nasdaq 7HANDL Index ETF,Nasdaq,False,False,,,ETF
 HNGE,"Hinge Health, Inc.",NYSE,False,False,,,Acción
 HNI,HNI Corporation,NYSE,False,False,,,Acción
@@ -5167,7 +5167,6 @@ HPK,"HighPeak Energy, Inc.",Nasdaq,False,False,,,Acción
 HPP,"Hudson Pacific Properties, Inc.",NYSE,False,False,,,Acción
 HQ,Horizon Quantum Holdings Ltd.,Nasdaq,False,False,,,Acción
 HQDG,Raub Brock Dividend Growth ETF,Nasdaq,False,False,,,ETF
-HQGO,Hartford US Quality Growth ETF,Nasdaq,False,False,,,ETF
 HQH,abrdn Healthcare Investors Shares of Beneficial Interest,NYSE,False,False,,,Acción
 HQI,"HireQuest, Inc.",Nasdaq,False,False,,,Acción
 HQL,abrdn Life Sciences Investors Shares of Beneficial Interest,NYSE,False,False,,,Acción
@@ -7104,7 +7103,6 @@ MTUS,Metallus Inc.,NYSE,False,False,,,Acción
 MTVA,MetaVia Inc.,Nasdaq,False,False,,,Acción
 MTW,"Manitowoc Company, Inc. (The)",NYSE,False,False,,,Acción
 MTX,Minerals Technologies Inc.,NYSE,False,False,,,Acción
-MTYY,GraniteShares YieldBOOST MSTR ETF,Nasdaq,False,False,,,ETF
 MTZ,"MasTec, Inc.",NYSE,False,False,,,Acción
 MUA,"Blackrock MuniAssets Fund, Inc",NYSE,False,False,,,Acción
 MUB,iShares National Muni Bond ETF,NYSE Arca,False,False,,,ETF
@@ -7620,7 +7618,6 @@ NXPL,NextPlat Corp,Nasdaq,False,False,,,Acción
 NXRT,"NexPoint Residential Trust, Inc.",NYSE,False,False,,,Acción
 NXST,"Nexstar Media Group, Inc.",Nasdaq,False,False,,,Acción
 NXT,Nextpower Inc.,Nasdaq,False,False,,,Acción
-NXTC,"NextCure, Inc.",Nasdaq,False,False,,,Acción
 NXTE,AXS Green Alpha ETF,NYSE Arca,False,False,,,ETF
 NXTG,First Trust Indxx NextG ETF,Nasdaq,False,False,,,ETF
 NXTS,Nexentis Technologies Inc.,Nasdaq,False,False,,,Acción
@@ -9079,7 +9076,6 @@ RYAAY,Ryanair Holdings plc,Nasdaq,False,False,,,Acción
 RYAM,Rayonier Advanced Materials Inc.,NYSE,False,False,,,Acción
 RYAN,"Ryan Specialty Holdings, Inc.",NYSE,False,False,,,Acción
 RYDE,Ryde Group Ltd.,NYSE American,False,False,,,Acción
-RYET,Ruanyun Edai Technology Inc.,Nasdaq,False,False,,,Acción
 RYLD,Global X Russell 2000 Covered Call ETF,NYSE Arca,False,False,,,ETF
 RYLG,Global X Russell 2000 Covered Call & Growth ETF,NYSE Arca,False,False,,,ETF
 RYM,"RYTHM, Inc.",Nasdaq,False,False,,,Acción
@@ -10092,7 +10088,6 @@ TECK,Teck Resources Ltd,NYSE,False,False,,,Acción
 TECL,Direxion Daily Technology Bull 3X ETF,NYSE Arca,False,False,,,ETF
 TECS,Direxion Technology Bear 3X ETF,NYSE Arca,False,False,,,ETF
 TECX,"Tectonic Therapeutic, Inc.",Nasdaq,False,False,,,Acción
-TECY,GraniteShares YieldBOOST Technology ETF,Nasdaq,False,False,,,ETF
 TEI,"Templeton Emerging Markets Income Fund, Inc.",NYSE,False,False,,,Acción
 TEK,iShares Technology Opportunities Active ETF,NYSE Arca,False,False,,,ETF
 TEKX,State Street Galaxy Transformative Tech Accelerators ETF,Nasdaq,False,False,,,ETF
@@ -10284,7 +10279,6 @@ TMSL,T. Rowe Price Small-Mid Cap ETF,NYSE Arca,False,False,,,ETF
 TMTS,Spartacus Acquisition Corp. II,Nasdaq,False,False,,,Acción
 TMV,Direxion Daily 20-Year Treasury Bear 3X,NYSE Arca,False,False,,,ETF
 TMVE,Thrivent Mid Cap Value ETF,NYSE Arca,False,False,,,ETF
-TMYY,GraniteShares YieldBOOST TSM ETF,Nasdaq,False,False,,,ETF
 TNA,Direxion Small Cap Bull 3X ETF,NYSE Arca,False,False,,,ETF
 TNC,Tennant Company,NYSE,False,False,,,Acción
 TNDM,"Tandem Diabetes Care, Inc.",Nasdaq,False,False,,,Acción
@@ -11359,7 +11353,6 @@ XENE,Xenon Pharmaceuticals Inc.,Nasdaq,False,False,,,Acción
 XERS,"Xeris Biopharma Holdings, Inc.",Nasdaq,False,False,,,Acción
 XES,State Street SPDR S&P Oil & Gas Equipment & Services ETF,NYSE Arca,False,False,,,ETF
 XEUR,Corgi Europe Equities 2x Daily ETF,Cboe BZX,False,False,,,ETF
-XEY,GraniteShares YieldBOOST Ether ETF,Nasdaq,False,False,,,ETF
 XFEB,FT Vest U.S. Equity Enhance & Moderate Buffer ETF - February,Cboe BZX,False,False,,,ETF
 XFIV,BondBloxx Bloomberg Five Year Target Duration US Treasury ETF,NYSE Arca,False,False,,,ETF
 XFLH,XFLH Capital Corporation,NYSE,False,False,,,Acción
@@ -11571,9 +11564,7 @@ YARW,"Yarrow Bioscience, Inc.",Nasdaq,False,False,,,Acción
 YASX,Yorkville America Space Index ETF,NYSE Arca,False,False,,,ETF
 YB,Yuanbao Inc.,Nasdaq,False,False,,,Acción
 YBIT,YieldMax Bitcoin Option Income Strategy ETF,NYSE Arca,False,False,,,ETF
-YBST,GraniteShares YieldBoost Single Stock Universe ETF,Nasdaq,False,False,,,ETF
 YBTC,Roundhill Bitcoin Covered Call Strategy ETF,Cboe BZX,False,False,,,ETF
-YBTY,GraniteShares YieldBoost TopYielders ETF,Nasdaq,False,False,,,ETF
 YCBD,"cbdMD, Inc.",NYSE American,False,False,,,Acción
 YCL,ProShares Ultra Yen,NYSE Arca,False,False,,,ETF
 YCLO,Franklin BSP CLO ETF,NYSE Arca,False,False,,,ETF
