@@ -1143,7 +1143,6 @@ ARGX,argenx SE,Nasdaq,False,False,,,Acción
 ARHS,"Arhaus, Inc.",Nasdaq,False,False,,,Acción
 ARIA,ARIA Opportunities ETF,NYSE Arca,False,False,,,ETF
 ARIS,Aris Mining Corporation,NYSE,False,False,,,Acción
-ARKB,ARK 21Shares Bitcoin ETF,Cboe BZX,False,False,,,ETF
 ARKD,ARK DIET Q1 Buffer ETF,Cboe BZX,False,False,,,ETF
 ARKE,ARK DIET Q3 Buffer ETF,Cboe BZX,False,False,,,ETF
 ARKF,ARK Blockchain & Fintech Innovation ETF,Cboe BZX,False,False,,,ETF
@@ -1686,6 +1685,7 @@ BID,Tribeca Strategic Acquisition Corp.,Nasdaq,False,False,,,Acción
 BIDD,iShares International Dividend Active ETF,NYSE Arca,False,False,,,ETF
 BIDG,Leverage Shares 2X Long BIDU Daily ETF,Nasdaq,False,False,,,ETF
 BIDU,"Baidu, Inc.",Nasdaq,False,False,,,Acción
+BIEQ,BNY Mellon Active International Equity ETF,Cboe BZX,False,False,,,ETF
 BIGY,YieldMax Target 12 Big 50 Option Income ETF,NYSE Arca,False,False,,,ETF
 BIII,Black Spade Acquisition III Co,NYSE,False,False,,,Acción
 BIL,State Street SPDR Bloomberg 1-3 Month T-Bill ETF,NYSE Arca,False,False,,,ETF
@@ -1980,6 +1980,7 @@ BSJY,Invesco BulletShares 2034 High Yield Corporate Bond ETF,Nasdaq,False,False,
 BSL,Blackstone Senior Floating Rate 2027 Term Fund,NYSE,False,False,,,Acción
 BSMA,Invesco BulletShares 2036 Municipal Bond ETF,Nasdaq,False,False,,,ETF
 BSMC,Brandes U.S. Small-Mid Cap Value ETF,Cboe BZX,False,False,,,ETF
+BSML,BNY Mellon Small Cap ETF,Nasdaq,False,False,,,ETF
 BSMQ,Invesco BulletShares 2026 Municipal Bond ETF,Nasdaq,False,False,,,ETF
 BSMR,Invesco BulletShares 2027 Municipal Bond ETF,Nasdaq,False,False,,,ETF
 BSMS,Invesco BulletShares 2028 Municipal Bond ETF,Nasdaq,False,False,,,ETF
@@ -2072,7 +2073,7 @@ BUSA,Brandes U.S. Value ETF,Cboe BZX,False,False,,,ETF
 BUSE,First Busey Corporation,Nasdaq,False,False,,,Acción
 BUSM,EA Bridgeway Ultra-Small Company Market ETF,Cboe BZX,False,False,,,ETF
 BUUU,BUUU Group Limited,Nasdaq,False,False,,,Acción
-BUXX,Strive Enhanced Income Short Maturity ETF,NYSE,False,False,,,ETF
+BUXX,Strive Enhanced Income Short Maturity ETF,NYSE Arca,False,False,,,ETF
 BUYB,ProShares S&P 500 Buyback Aristocrats ETF,NYSE Arca,False,False,,,ETF
 BUYO,KraneShares Man Buyout Beta Index ETF,NYSE Arca,False,False,,,ETF
 BUYW,Main BuyWrite ETF,Cboe BZX,False,False,,,ETF
@@ -3263,8 +3264,7 @@ DRIP,Direxion Daily S&P Oil & Gas Exp. & Prod. Bear 2X ETF,NYSE Arca,False,False
 DRIV,Global X Autonomous & Electric Vehicles ETF,Nasdaq,False,False,,,ETF
 DRK,DarkHorse Technologies Inc.,Nasdaq,False,False,,,Acción
 DRKY,VistaShares Target 15 DRUKMacro Distribution ETF,NYSE Arca,False,False,,,ETF
-DRLL,Strive U.S. Energy ETF,NYSE,False,False,,,ETF
-DRMA,"Dermata Therapeutics, Inc.",Nasdaq,False,False,,,Acción
+DRLL,Strive U.S. Energy ETF,NYSE Arca,False,False,,,ETF
 DRMP,Tuttle Capital Memory Stack Income Blast ETF,Cboe BZX,False,False,,,ETF
 DRMY,XFUNDS Memory Income ETF,NYSE Arca,False,False,,,ETF
 DRN,Direxion Daily Real Estate Bull 3X ETF,NYSE Arca,False,False,,,ETF
@@ -4423,7 +4423,7 @@ FTSD,Franklin Short Duration U.S. Government ETF,NYSE Arca,False,False,,,ETF
 FTSL,First Trust Senior Loan Fund,Nasdaq,False,False,,,ETF
 FTSM,First Trust Enhanced Short Maturity ETF,Nasdaq,False,False,,,ETF
 FTW,Presidio Production Company,NYSE,False,False,,,Acción
-FTWO,Strive Natural Resources and Security ETF,NYSE,False,False,,,ETF
+FTWO,Strive Natural Resources and Security ETF,NYSE Arca,False,False,,,ETF
 FTXG,First Trust Nasdaq Food & Beverage ETF,Nasdaq,False,False,,,ETF
 FTXH,First Trust Nasdaq Pharmaceuticals ETF,Nasdaq,False,False,,,ETF
 FTXL,First Trust Nasdaq Semiconductor ETF,Nasdaq,False,False,,,ETF
@@ -4433,7 +4433,6 @@ FTXR,First Trust Nasdaq Transportation ETF,Nasdaq,False,False,,,ETF
 FUBO,FuboTV Inc.,NYSE,False,False,,,Acción
 FUFU,BitFuFu Inc.,Nasdaq,False,False,,,Acción
 FUL,H. B. Fuller Company,NYSE,False,False,,,Acción
-FULC,"Fulcrum Therapeutics, Inc.",Nasdaq,False,False,,,Acción
 FULT,Fulton Financial Corporation,Nasdaq,False,False,,,Acción
 FUMB,First Trust Ultra Short Duration Municipal ETF,NYSE Arca,False,False,,,ETF
 FUN,Six Flags Entertainment Corporation,NYSE,False,False,,,Acción
@@ -4513,6 +4512,7 @@ GARP,iShares MSCI USA Quality GARP ETF,Cboe BZX,False,False,,,ETF
 GARY,Mango Growth ETF,Nasdaq,False,False,,,ETF
 GASS,"StealthGas, Inc.",Nasdaq,False,False,,,Acción
 GASZ,Corgi Natural Gas Power & Turbines ETF,Cboe BZX,False,False,,,ETF
+GATR,Gator Capital Long/Short ETF,NYSE Arca,False,False,,,ETF
 GATX,GATX Corporation,NYSE,False,False,,,Acción
 GAU,Galiano Gold Inc.,NYSE American,False,False,,,Acción
 GAUG,FT Vest U.S. Equity Moderate Buffer ETF - August,Cboe BZX,False,False,,,ETF
@@ -5864,7 +5864,6 @@ JA,Janus Henderson AA-A CLO ETF,NYSE Arca,False,False,,,ETF
 JAAA,Janus Henderson AAA CLO ETF,NYSE Arca,False,False,,,ETF
 JABS,Janus Henderson Asset-Backed Securities ETF,NYSE Arca,False,False,,,ETF
 JACK,Jack In The Box Inc.,Nasdaq,False,False,,,Acción
-JACS,Jackson Acquisition Company II,NYSE,False,False,,,Acción
 JADB,Aptus January Deep Buffer ETF,Cboe BZX,False,False,,,ETF
 JADE,JPMorgan Active Developing Markets Equity ETF,NYSE Arca,False,False,,,ETF
 JAGU,Jaguar Uranium Corp.,NYSE American,False,False,,,Acción
@@ -5887,6 +5886,7 @@ JANZ,TrueShares Structured Outcome (January) ETF,Cboe BZX,False,False,,,ETF
 JAPN,Horizon Kinetics Japan Owner Operator ETF,Nasdaq,False,False,,,ETF
 JAVA,JPMorgan Active Value ETF,NYSE Arca,False,False,,,ETF
 JAZZ,Jazz Pharmaceuticals plc,Nasdaq,False,False,,,Acción
+JBAI,Bitwise Janus Henderson AI Infrastructure Credit ETF,NYSE Arca,False,False,,,ETF
 JBBB,Janus Henderson B-BBB CLO ETF,Cboe BZX,False,False,,,ETF
 JBGS,JBG SMITH Properties,NYSE,False,False,,,Acción
 JBI,"Janus International Group, Inc.",NYSE,False,False,,,Acción
@@ -6706,7 +6706,6 @@ MCHB,Mechanics Bancorp,Nasdaq,False,False,,,Acción
 MCHG,Leverage Shares 2X Long MCHP Daily ETF,Cboe BZX,False,False,,,ETF
 MCHI,iShares MSCI China ETF,Nasdaq,False,False,,,ETF
 MCHS,Matthews China Innovators Active ETF,Nasdaq,False,False,,,ETF
-MCHU,Tradr 2X Long MCHP Daily ETF,Cboe BZX,False,False,,,ETF
 MCHX,"Marchex, Inc.",Nasdaq,False,False,,,Acción
 MCI,Barings Corporate Investors,NYSE,False,False,,,Acción
 MCN,XAI Madison Equity Premium Income Fund,NYSE,False,False,,,Acción
@@ -6999,7 +6998,6 @@ MQY,"Blackrock MuniYield Quality Fund, Inc.",NYSE,False,False,,,Acción
 MRA,GraniteShares Autocallable MARA ETF,Nasdaq,False,False,,,ETF
 MRAL,GraniteShares 2x Long MARA Daily ETF,Nasdaq,False,False,,,ETF
 MRAM,"Everspin Technologies, Inc.",Nasdaq,False,False,,,Acción
-MRAX,Tradr 2X Long MRAM Daily ETF,Cboe BZX,False,False,,,ETF
 MRBK,Meridian Corporation,Nasdaq,False,False,,,Acción
 MRCO,Mercator Acquisition Corp.,Nasdaq,False,False,,,Acción
 MRCP,PGIM S&P 500 Buffer 12 ETF - March,Cboe BZX,False,False,,,ETF
@@ -7713,7 +7711,6 @@ OGEN,Oragenics Inc.,NYSE American,False,False,,,Acción
 OGG,Osisko Gold Group Inc.,NYSE,False,False,,,Acción
 OGI,Organigram Global Inc.,Nasdaq,False,False,,,Acción
 OGIG,ALPS O'Shares Global Internet Giants ETF,NYSE Arca,False,False,,,ETF
-OGN,Organon & Co.,NYSE,False,False,,,Acción
 OGS,"ONE Gas, Inc.",NYSE,False,False,,,Acción
 OGSP,Obra High Grade Structured Products ETF,NYSE Arca,False,False,,,ETF
 OHAC,Oceanhawk Acquisition Corp.,Nasdaq,False,False,,,Acción
@@ -9369,7 +9366,7 @@ SHLS,"Shoals Technologies Group, Inc.",Nasdaq,False,False,,,Acción
 SHM,State Street SPDR Nuveen ICE Short Term Municipal Bond ETF,NYSE Arca,False,False,,,ETF
 SHMD,SCHMID Group N.V.,Nasdaq,False,False,,,Acción
 SHO,"Sunstone Hotel Investors, Inc. Sunstone Hotel Investors, Inc.",NYSE,False,False,,,Acción
-SHOC,Strive U.S. Semiconductor ETF,NYSE,False,False,,,ETF
+SHOC,Strive U.S. Semiconductor ETF,NYSE Arca,False,False,,,ETF
 SHOE,"Shoe Station Group, Inc.",Nasdaq,False,False,,,Acción
 SHOO,"Steven Madden, Ltd.",Nasdaq,False,False,,,Acción
 SHOT,RMG ML Sports Holdings,Nasdaq,False,False,,,Acción
@@ -9493,6 +9490,7 @@ SLRC,SLR Investment Corp. - Closed End Fund,Nasdaq,False,False,,,Acción
 SLS,"SELLAS Life Sciences Group, Inc.",Nasdaq,False,False,,,Acción
 SLSN,"Solesence, Inc.",Nasdaq,False,False,,,Acción
 SLSR,Solaris Resources Inc.,NYSE American,False,False,,,Acción
+SLTE,"Slate Medicines, Inc.",Nasdaq,False,False,,,Acción
 SLTY,YieldMax Ultra Short Option Income Strategy ETF,NYSE Arca,False,False,,,ETF
 SLV,iShares Silver Trust,NYSE Arca,False,False,,,ETF
 SLVI,NEOS Silver High Income ETF,Cboe BZX,False,False,,,ETF
@@ -9838,7 +9836,6 @@ STBQ,Amplify Stablecoin Technology Leaders ETF,NYSE Arca,False,False,,,ETF
 STC,Stewart Information Services Corporation,NYSE,False,False,,,Acción
 STCE,Schwab Crypto Thematic Natural Language Processing ETF,NYSE Arca,False,False,,,ETF
 STDN,"Standard Nuclear, Inc.",NYSE,False,False,,,Acción
-STEM,"Stem, Inc.",NYSE,False,False,,,Acción
 STEN,iShares Large Cap 10% Target Buffer Sep ETF,Cboe BZX,False,False,,,ETF
 STEP,StepStone Group Inc.,Nasdaq,False,False,,,Acción
 STEW,"SRH Total Return Fund, Inc.",NYSE,False,False,,,Acción
@@ -9883,16 +9880,16 @@ STTK,"Shattuck Labs, Inc.",Nasdaq,False,False,,,Acción
 STUB,"StubHub Holdings, Inc.",NYSE,False,False,,,Acción
 STVN,Stevanato Group S.p.A.,NYSE,False,False,,,Acción
 STWD,"STARWOOD PROPERTY TRUST, INC. Starwood Property Trust Inc.",NYSE,False,False,,,Acción
-STXD,Strive 1000 Dividend Growth ETF,NYSE,False,False,,,ETF
-STXE,Strive Emerging Markets Ex-China ETF,NYSE,False,False,,,ETF
-STXF,Strive 500 ETF,NYSE,False,False,,,ETF
-STXG,Strive 1000 Growth ETF,NYSE,False,False,,,ETF
-STXK,Strive Small-Cap ETF,NYSE,False,False,,,ETF
+STXD,Strive 1000 Dividend Growth ETF,NYSE Arca,False,False,,,ETF
+STXE,Strive Emerging Markets Ex-China ETF,NYSE Arca,False,False,,,ETF
+STXF,Strive 500 ETF,NYSE Arca,False,False,,,ETF
+STXG,Strive 1000 Growth ETF,NYSE Arca,False,False,,,ETF
+STXK,Strive Small-Cap ETF,NYSE Arca,False,False,,,ETF
 STXL,Defiance Daily Target 2x Long STX ETF,Cboe BZX,False,False,,,ETF
 STXS,"Stereotaxis, Inc.",NYSE American,False,False,,,Acción
-STXT,Strive Total Return Bond ETF,NYSE,False,False,,,ETF
+STXT,Strive Total Return Bond ETF,NYSE Arca,False,False,,,ETF
 STXU,Leverage Shares 2X Long STX Daily ETF,Cboe BZX,False,False,,,ETF
-STXV,Strive 1000 Value ETF,NYSE,False,False,,,ETF
+STXV,Strive 1000 Value ETF,NYSE Arca,False,False,,,ETF
 STXX,Tradr 2X Long STX Daily ETF,Cboe BZX,False,False,,,ETF
 STYL,Corgi Lifestyle Brands ETF,Cboe BZX,False,False,,,ETF
 SU,Suncor Energy  Inc.,NYSE,False,False,,,Acción
@@ -9969,7 +9966,7 @@ SZZL,Sizzle Acquisition Corp. II,Nasdaq,False,False,,,Acción
 TABD,Transamerica Bond Active ETF,NYSE Arca,False,False,,,ETF
 TAC,TransAlta Corporation,NYSE,False,False,,,Acción
 TACH,Titan Acquisition Corp.,Nasdaq,False,False,,,Acción
-TACK,Fairlead Tactical Sector ETF,NYSE Arca,False,False,,,ETF
+TACK,Amplify Fairlead Tactical Sector ETF,NYSE Arca,False,False,,,ETF
 TACN,T. Rowe Price Active Core International Equity ETF,NYSE Arca,False,False,,,ETF
 TACO,Berto Acquisition Corp.,Nasdaq,False,False,,,Acción
 TACT,TransAct Technologies Incorporated,Nasdaq,False,False,,,Acción
@@ -10019,6 +10016,7 @@ TBFG,The Brinsmere Fund Growth ETF,NYSE Arca,False,False,,,ETF
 TBG,TBG Dividend Focus ETF,NYSE Arca,False,False,,,ETF
 TBI,"TrueBlue, Inc.",NYSE,False,False,,,Acción
 TBIL,F/m US Treasury 3 Month Bill Fund,Nasdaq,False,False,,,ETF
+TBIT,21shares Bitcoin ETF,Cboe BZX,False,False,,,ETF
 TBJL,Innovator 20  Year Treasury Bond 9 Buffer ETF - July,Cboe BZX,False,False,,,ETF
 TBLA,Taboola.com Ltd.,Nasdaq,False,False,,,Acción
 TBLD,Thornburg Income Builder Opportunities Trust - Closed End Fund,Nasdaq,False,False,,,Acción
@@ -10634,7 +10632,6 @@ UMAR,Innovator U.S. Equity Ultra Buffer ETF - March,Cboe BZX,False,False,,,ETF
 UMAY,Innovator U.S. Equity Ultra Buffer ETF - May,Cboe BZX,False,False,,,ETF
 UMBF,UMB Financial Corporation,Nasdaq,False,False,,,Acción
 UMC,United Microelectronics Corporation (NEW),NYSE,False,False,,,Acción
-UMCU,Tradr 2X Long UMC Daily ETF,Cboe BZX,False,False,,,ETF
 UMCX,Corgi UMC 2x Daily ETF,Cboe BZX,False,False,,,ETF
 UMDD,UltraPro MidCap400,NYSE Arca,False,False,,,ETF
 UMH,"UMH Properties, Inc.",NYSE,False,False,,,Acción
@@ -10947,7 +10944,6 @@ VLU,State Street SPDR S&P 1500 Value Tilt ETF,NYSE Arca,False,False,,,ETF
 VLUE,iShares MSCI USA Value Factor ETF,Cboe BZX,False,False,,,ETF
 VLY,Valley National Bancorp,Nasdaq,False,False,,,Acción
 VMAR,Vision Marine Technologies Inc.,Nasdaq,False,False,,,Acción
-VMAX,Hartford US Value ETF,Cboe BZX,False,False,,,ETF
 VMBS,Vanguard Mortgage-Backed Securities ETF,Nasdaq,False,False,,,ETF
 VMD,"Viemed Healthcare, Inc.",Nasdaq,False,False,,,Acción
 VMET,Versamet Royalties Corporation,Nasdaq,False,False,,,Acción

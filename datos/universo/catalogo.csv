@@ -1734,7 +1734,6 @@ ARGX,argenx SE,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 ARHS,"Arhaus, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 ARIA,ARIA Opportunities ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 ARIS,Aris Mining Corporation,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
-ARKB,ARK 21Shares Bitcoin ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 ARKD,ARK DIET Q1 Buffer ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 ARKE,ARK DIET Q3 Buffer ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 ARKF,ARK Blockchain & Fintech Innovation ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
@@ -2273,6 +2272,7 @@ BID,Tribeca Strategic Acquisition Corp.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 BIDD,iShares International Dividend Active ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 BIDG,Leverage Shares 2X Long BIDU Daily ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 BIDU,"Baidu, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
+BIEQ,BNY Mellon Active International Equity ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 BIGY,YieldMax Target 12 Big 50 Option Income ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 BIII,Black Spade Acquisition III Co,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 BIL,State Street SPDR Bloomberg 1-3 Month T-Bill ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
@@ -2564,6 +2564,7 @@ BSJY,Invesco BulletShares 2034 High Yield Corporate Bond ETF,EE. UU.,Nasdaq,ETF,
 BSL,Blackstone Senior Floating Rate 2027 Term Fund,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 BSMA,Invesco BulletShares 2036 Municipal Bond ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 BSMC,Brandes U.S. Small-Mid Cap Value ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
+BSML,BNY Mellon Small Cap ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 BSMQ,Invesco BulletShares 2026 Municipal Bond ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 BSMR,Invesco BulletShares 2027 Municipal Bond ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 BSMS,Invesco BulletShares 2028 Municipal Bond ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
@@ -2656,7 +2657,7 @@ BUSA,Brandes U.S. Value ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 BUSE,First Busey Corporation,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 BUSM,EA Bridgeway Ultra-Small Company Market ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 BUUU,BUUU Group Limited,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
-BUXX,Strive Enhanced Income Short Maturity ETF,EE. UU.,NYSE,ETF,,ETF de EE. UU.
+BUXX,Strive Enhanced Income Short Maturity ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 BUYB,ProShares S&P 500 Buyback Aristocrats ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 BUYO,KraneShares Man Buyout Beta Index ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 BUYW,Main BuyWrite ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
@@ -3839,8 +3840,7 @@ DRIP,Direxion Daily S&P Oil & Gas Exp. & Prod. Bear 2X ETF,EE. UU.,NYSE Arca,ETF
 DRIV,Global X Autonomous & Electric Vehicles ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 DRK,DarkHorse Technologies Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 DRKY,VistaShares Target 15 DRUKMacro Distribution ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
-DRLL,Strive U.S. Energy ETF,EE. UU.,NYSE,ETF,,ETF de EE. UU.
-DRMA,"Dermata Therapeutics, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
+DRLL,Strive U.S. Energy ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 DRMP,Tuttle Capital Memory Stack Income Blast ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 DRMY,XFUNDS Memory Income ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 DRN,Direxion Daily Real Estate Bull 3X ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
@@ -4993,7 +4993,7 @@ FTSD,Franklin Short Duration U.S. Government ETF,EE. UU.,NYSE Arca,ETF,,ETF de E
 FTSL,First Trust Senior Loan Fund,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 FTSM,First Trust Enhanced Short Maturity ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 FTW,Presidio Production Company,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
-FTWO,Strive Natural Resources and Security ETF,EE. UU.,NYSE,ETF,,ETF de EE. UU.
+FTWO,Strive Natural Resources and Security ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 FTXG,First Trust Nasdaq Food & Beverage ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 FTXH,First Trust Nasdaq Pharmaceuticals ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 FTXL,First Trust Nasdaq Semiconductor ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
@@ -5003,7 +5003,6 @@ FTXR,First Trust Nasdaq Transportation ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 FUBO,FuboTV Inc.,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 FUFU,BitFuFu Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 FUL,H. B. Fuller Company,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
-FULC,"Fulcrum Therapeutics, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 FULT,Fulton Financial Corporation,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 FUMB,First Trust Ultra Short Duration Municipal ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 FUN,Six Flags Entertainment Corporation,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
@@ -5082,6 +5081,7 @@ GARP,iShares MSCI USA Quality GARP ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 GARY,Mango Growth ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 GASS,"StealthGas, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 GASZ,Corgi Natural Gas Power & Turbines ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
+GATR,Gator Capital Long/Short ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 GATX,GATX Corporation,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 GAU,Galiano Gold Inc.,EE. UU.,NYSE American,Acción,,Nasdaq y NYSE
 GAUG,FT Vest U.S. Equity Moderate Buffer ETF - August,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
@@ -6428,7 +6428,6 @@ JA,Janus Henderson AA-A CLO ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 JAAA,Janus Henderson AAA CLO ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 JABS,Janus Henderson Asset-Backed Securities ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 JACK,Jack In The Box Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
-JACS,Jackson Acquisition Company II,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 JADB,Aptus January Deep Buffer ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 JADE,JPMorgan Active Developing Markets Equity ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 JAGU,Jaguar Uranium Corp.,EE. UU.,NYSE American,Acción,,Nasdaq y NYSE
@@ -6451,6 +6450,7 @@ JANZ,TrueShares Structured Outcome (January) ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE
 JAPN,Horizon Kinetics Japan Owner Operator ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 JAVA,JPMorgan Active Value ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 JAZZ,Jazz Pharmaceuticals plc,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
+JBAI,Bitwise Janus Henderson AI Infrastructure Credit ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 JBBB,Janus Henderson B-BBB CLO ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 JBGS,JBG SMITH Properties,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 JBI,"Janus International Group, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
@@ -7268,7 +7268,6 @@ MCHB,Mechanics Bancorp,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 MCHG,Leverage Shares 2X Long MCHP Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 MCHI,iShares MSCI China ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 MCHS,Matthews China Innovators Active ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
-MCHU,Tradr 2X Long MCHP Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 MCHX,"Marchex, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 MCI,Barings Corporate Investors,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 MCN,XAI Madison Equity Premium Income Fund,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
@@ -7561,7 +7560,6 @@ MQY,"Blackrock MuniYield Quality Fund, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 MRA,GraniteShares Autocallable MARA ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 MRAL,GraniteShares 2x Long MARA Daily ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 MRAM,"Everspin Technologies, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
-MRAX,Tradr 2X Long MRAM Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 MRBK,Meridian Corporation,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 MRCO,Mercator Acquisition Corp.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 MRCP,PGIM S&P 500 Buffer 12 ETF - March,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
@@ -8271,7 +8269,6 @@ OGEN,Oragenics Inc.,EE. UU.,NYSE American,Acción,,Nasdaq y NYSE
 OGG,Osisko Gold Group Inc.,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 OGI,Organigram Global Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 OGIG,ALPS O'Shares Global Internet Giants ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
-OGN,Organon & Co.,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 OGS,"ONE Gas, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 OGSP,Obra High Grade Structured Products ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 OHAC,Oceanhawk Acquisition Corp.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
@@ -9919,7 +9916,7 @@ SHLS,"Shoals Technologies Group, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 SHM,State Street SPDR Nuveen ICE Short Term Municipal Bond ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 SHMD,SCHMID Group N.V.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 SHO,"Sunstone Hotel Investors, Inc. Sunstone Hotel Investors, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
-SHOC,Strive U.S. Semiconductor ETF,EE. UU.,NYSE,ETF,,ETF de EE. UU.
+SHOC,Strive U.S. Semiconductor ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 SHOE,"Shoe Station Group, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 SHOO,"Steven Madden, Ltd.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 SHOT,RMG ML Sports Holdings,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
@@ -10042,6 +10039,7 @@ SLRC,SLR Investment Corp. - Closed End Fund,EE. UU.,Nasdaq,Acción,,Nasdaq y NYS
 SLS,"SELLAS Life Sciences Group, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 SLSN,"Solesence, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 SLSR,Solaris Resources Inc.,EE. UU.,NYSE American,Acción,,Nasdaq y NYSE
+SLTE,"Slate Medicines, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 SLTY,YieldMax Ultra Short Option Income Strategy ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 SLV,iShares Silver Trust,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 SLVI,NEOS Silver High Income ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
@@ -10386,7 +10384,6 @@ STBQ,Amplify Stablecoin Technology Leaders ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE.
 STC,Stewart Information Services Corporation,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 STCE,Schwab Crypto Thematic Natural Language Processing ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 STDN,"Standard Nuclear, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
-STEM,"Stem, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 STEN,iShares Large Cap 10% Target Buffer Sep ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 STEP,StepStone Group Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 STEW,"SRH Total Return Fund, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
@@ -10430,16 +10427,16 @@ STTK,"Shattuck Labs, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 STUB,"StubHub Holdings, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 STVN,Stevanato Group S.p.A.,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 STWD,"STARWOOD PROPERTY TRUST, INC. Starwood Property Trust Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
-STXD,Strive 1000 Dividend Growth ETF,EE. UU.,NYSE,ETF,,ETF de EE. UU.
-STXE,Strive Emerging Markets Ex-China ETF,EE. UU.,NYSE,ETF,,ETF de EE. UU.
-STXF,Strive 500 ETF,EE. UU.,NYSE,ETF,,ETF de EE. UU.
-STXG,Strive 1000 Growth ETF,EE. UU.,NYSE,ETF,,ETF de EE. UU.
-STXK,Strive Small-Cap ETF,EE. UU.,NYSE,ETF,,ETF de EE. UU.
+STXD,Strive 1000 Dividend Growth ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
+STXE,Strive Emerging Markets Ex-China ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
+STXF,Strive 500 ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
+STXG,Strive 1000 Growth ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
+STXK,Strive Small-Cap ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 STXL,Defiance Daily Target 2x Long STX ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 STXS,"Stereotaxis, Inc.",EE. UU.,NYSE American,Acción,,Nasdaq y NYSE
-STXT,Strive Total Return Bond ETF,EE. UU.,NYSE,ETF,,ETF de EE. UU.
+STXT,Strive Total Return Bond ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 STXU,Leverage Shares 2X Long STX Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
-STXV,Strive 1000 Value ETF,EE. UU.,NYSE,ETF,,ETF de EE. UU.
+STXV,Strive 1000 Value ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 STXX,Tradr 2X Long STX Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 STYL,Corgi Lifestyle Brands ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 SU,Suncor Energy  Inc.,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
@@ -10516,7 +10513,7 @@ SZZL,Sizzle Acquisition Corp. II,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 TABD,Transamerica Bond Active ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 TAC,TransAlta Corporation,EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 TACH,Titan Acquisition Corp.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
-TACK,Fairlead Tactical Sector ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
+TACK,Amplify Fairlead Tactical Sector ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 TACN,T. Rowe Price Active Core International Equity ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 TACO,Berto Acquisition Corp.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 TACT,TransAct Technologies Incorporated,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
@@ -10566,6 +10563,7 @@ TBFG,The Brinsmere Fund Growth ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 TBG,TBG Dividend Focus ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 TBI,"TrueBlue, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
 TBIL,F/m US Treasury 3 Month Bill Fund,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
+TBIT,21shares Bitcoin ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 TBJL,Innovator 20  Year Treasury Bond 9 Buffer ETF - July,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 TBLA,Taboola.com Ltd.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 TBLD,Thornburg Income Builder Opportunities Trust - Closed End Fund,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
@@ -11178,7 +11176,6 @@ UMAR,Innovator U.S. Equity Ultra Buffer ETF - March,EE. UU.,Cboe BZX,ETF,,ETF de
 UMAY,Innovator U.S. Equity Ultra Buffer ETF - May,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 UMBF,UMB Financial Corporation,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 UMC,United Microelectronics Corporation (NEW),EE. UU.,NYSE,Acción,,Nasdaq y NYSE
-UMCU,Tradr 2X Long UMC Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 UMCX,Corgi UMC 2x Daily ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 UMDD,UltraPro MidCap400,EE. UU.,NYSE Arca,ETF,,ETF de EE. UU.
 UMH,"UMH Properties, Inc.",EE. UU.,NYSE,Acción,,Nasdaq y NYSE
@@ -11490,7 +11487,6 @@ VLU,State Street SPDR S&P 1500 Value Tilt ETF,EE. UU.,NYSE Arca,ETF,,ETF de EE. 
 VLUE,iShares MSCI USA Value Factor ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 VLY,Valley National Bancorp,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 VMAR,Vision Marine Technologies Inc.,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
-VMAX,Hartford US Value ETF,EE. UU.,Cboe BZX,ETF,,ETF de EE. UU.
 VMBS,Vanguard Mortgage-Backed Securities ETF,EE. UU.,Nasdaq,ETF,,ETF de EE. UU.
 VMD,"Viemed Healthcare, Inc.",EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 VMET,Versamet Royalties Corporation,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
