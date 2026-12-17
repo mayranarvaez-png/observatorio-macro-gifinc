@@ -1,27 +1,27 @@
 {
   "pib_var_anual": {
     "estado": "ok",
-    "actualizado": "2026-12-16 12:33",
+    "actualizado": "2026-12-17 12:26",
     "ultimo_dato": "2026-07-01",
     "observaciones": 83
   },
   "desempleo": {
     "estado": "ok",
-    "actualizado": "2026-12-16 12:33",
-    "ultimo_dato": "2026-09-01",
-    "observaciones": 237
+    "actualizado": "2026-12-17 12:26",
+    "ultimo_dato": "2026-10-01",
+    "observaciones": 238
   },
   "ipc_anual": {
     "estado": "ok",
-    "actualizado": "2026-12-16 12:33",
-    "ultimo_dato": "2026-10-01",
-    "observaciones": 262
+    "actualizado": "2026-12-17 12:26",
+    "ultimo_dato": "2026-11-01",
+    "observaciones": 263
   },
   "ipc_nucleo": {
     "estado": "ok",
-    "actualizado": "2026-12-16 12:33",
-    "ultimo_dato": "2026-10-01",
-    "observaciones": 262
+    "actualizado": "2026-12-17 12:27",
+    "ultimo_dato": "2026-11-01",
+    "observaciones": 263
   },
   "tpm": {
     "estado": "error",
@@ -29,7 +29,7 @@
     "ultimo_dato": "2026-11-26",
     "observaciones": 7999,
     "error": "not well-formed (invalid token): line 4, column 17",
-    "intento": "2026-12-16 12:33"
+    "intento": "2026-12-17 12:27"
   },
   "ibr_on": {
     "estado": "error",
@@ -37,7 +37,7 @@
     "ultimo_dato": "2026-11-25",
     "observaciones": 4608,
     "error": "not well-formed (invalid token): line 4, column 17",
-    "intento": "2026-12-16 12:33"
+    "intento": "2026-12-17 12:27"
   },
   "ibr_3m": {
     "estado": "error",
@@ -45,7 +45,7 @@
     "ultimo_dato": "2026-11-25",
     "observaciones": 3489,
     "error": "not well-formed (invalid token): line 4, column 17",
-    "intento": "2026-12-16 12:33"
+    "intento": "2026-12-17 12:27"
   },
   "tes_1": {
     "estado": "error",
@@ -53,7 +53,7 @@
     "ultimo_dato": "2026-10-01",
     "observaciones": 261,
     "error": "not well-formed (invalid token): line 4, column 17",
-    "intento": "2026-12-16 12:33"
+    "intento": "2026-12-17 12:27"
   },
   "tes_5": {
     "estado": "error",
@@ -61,7 +61,7 @@
     "ultimo_dato": "2026-10-01",
     "observaciones": 261,
     "error": "not well-formed (invalid token): line 4, column 17",
-    "intento": "2026-12-16 12:33"
+    "intento": "2026-12-17 12:27"
   },
   "tes_10": {
     "estado": "error",
@@ -69,7 +69,7 @@
     "ultimo_dato": "2026-10-01",
     "observaciones": 261,
     "error": "not well-formed (invalid token): line 4, column 17",
-    "intento": "2026-12-16 12:33"
+    "intento": "2026-12-17 12:27"
   },
   "colcap": {
     "estado": "error",
@@ -77,73 +77,65 @@
     "ultimo_dato": "2026-10-01",
     "observaciones": 226,
     "error": "not well-formed (invalid token): line 4, column 17",
-    "intento": "2026-12-16 12:33"
+    "intento": "2026-12-17 12:27"
   },
   "trm": {
     "estado": "ok",
-    "actualizado": "2026-12-16 12:33",
-    "ultimo_dato": "2026-12-16",
-    "observaciones": 5202
+    "actualizado": "2026-12-17 12:27",
+    "ultimo_dato": "2026-12-17",
+    "observaciones": 5203
   },
   "cuenta_corriente": {
-    "estado": "error",
-    "actualizado": "2026-12-15 13:12",
+    "estado": "ok",
+    "actualizado": "2026-12-17 12:27",
     "ultimo_dato": "2025-01-01",
-    "observaciones": 21,
-    "error": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=90)",
-    "intento": "2026-12-16 12:34"
+    "observaciones": 21
   },
   "ied": {
-    "estado": "error",
-    "actualizado": "2026-12-15 13:12",
+    "estado": "ok",
+    "actualizado": "2026-12-17 12:27",
     "ultimo_dato": "2025-01-01",
-    "observaciones": 21,
-    "error": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=90)",
-    "intento": "2026-12-16 12:36"
+    "observaciones": 21
   },
   "deuda_gobierno": {
-    "estado": "error",
-    "actualizado": "2026-12-15 13:12",
+    "estado": "ok",
+    "actualizado": "2026-12-17 12:27",
     "ultimo_dato": "2024-01-01",
-    "observaciones": 17,
-    "error": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=90)",
-    "intento": "2026-12-16 12:37"
+    "observaciones": 17
   },
   "balance_fiscal": {
-    "estado": "error",
-    "actualizado": "2026-12-15 13:12",
+    "estado": "ok",
+    "actualizado": "2026-12-17 12:27",
     "ultimo_dato": "2024-01-01",
-    "observaciones": 17,
-    "error": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=90)",
-    "intento": "2026-12-16 12:39"
+    "observaciones": 17
   },
   "ust_10": {
     "estado": "ok",
-    "actualizado": "2026-12-16 12:39",
-    "ultimo_dato": "2026-12-14",
-    "observaciones": 5491
-  },
-  "breakeven_10": {
-    "estado": "ok",
-    "actualizado": "2026-12-16 12:39",
+    "actualizado": "2026-12-17 12:27",
     "ultimo_dato": "2026-12-15",
     "observaciones": 5492
   },
+  "breakeven_10": {
+    "estado": "ok",
+    "actualizado": "2026-12-17 12:27",
+    "ultimo_dato": "2026-12-16",
+    "observaciones": 5493
+  },
   "ipc_usa": {
     "estado": "ok",
-    "actualizado": "2026-12-16 12:39",
+    "actualizado": "2026-12-17 12:27",
     "ultimo_dato": "2026-11-01",
     "observaciones": 250
   },
   "spread_tes_ust": {
     "estado": "ok",
-    "actualizado": "2026-12-16 12:39",
+    "actualizado": "2026-12-17 12:27",
     "ultimo_dato": "2026-10-01",
     "observaciones": 261
   },
   "damodaran": {
     "estado": "ok",
-    "actualizado": "2026-12-16 12:39",
+    "actualizado": "2026-12-17 12:27",
     "ultimo_dato": "2026-01-01"
   }
 }
