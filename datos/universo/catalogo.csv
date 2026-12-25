@@ -12349,7 +12349,6 @@ ZYN,PTL LTD,EE. UU.,Nasdaq,Acción,,Nasdaq y NYSE
 A2A.MI,A2A,Italia,Borsa Italiana,Acción,Utilities,FTSE MIB
 AAF.L,Airtel Africa,Reino Unido,Londres,Acción,Telecommunications Service Providers,FTSE 100
 AAL.L,Anglo American plc,Reino Unido,Londres,Acción,Industrial Metals and Mining,FTSE 100
-ABBN.SW,ABB Ltd,Suiza,SIX Suiza,Acción,Industrials,SMI
 ABDN.L,Aberdeen Group,Reino Unido,Londres,Acción,Investment Banking and Brokerage Services,FTSE 100
 ABF.L,Associated British Foods,Reino Unido,Londres,Acción,Food Producers,FTSE 100
 ABI.BR,Anheuser-Busch InBev,Bélgica,Euronext Bruselas,Acción,Consumer Staples,Euro Stoxx 50
@@ -12369,12 +12368,10 @@ AGN.AS,Aegon,Países Bajos,Euronext Ámsterdam,Acción,Financials,AEX
 AI.PA,Air Liquide,Francia,Euronext París,Acción,Basic Materials,CAC 40|Euro Stoxx 50
 AIR.PA,Airbus,Francia,Euronext París,Acción,Aerospace & Defence,DAX|CAC 40|Euro Stoxx 50
 AKZA.AS,AkzoNobel,Países Bajos,Euronext Ámsterdam,Acción,Basic Materials,AEX
-ALC.SW,Alcon Inc,Suiza,SIX Suiza,Acción,Health care,SMI
 ALV.DE,Allianz,Alemania,Xetra,Acción,Financial Services,DAX|Euro Stoxx 50
 ALW.L,Alliance Witan,Reino Unido,Londres,Acción,Closed End Investments,FTSE 100
 AMC.L,Airtel Mobile Commerce,Reino Unido,Londres,Acción,Investment Banking and Brokerage Services,FTSE 100
 AMP.MI,Amplifon,Italia,Borsa Italiana,Acción,Health Care,FTSE MIB
-AMRZ.SW,Amrize AG,Suiza,SIX Suiza,Acción,Materials,SMI
 AMS.MC,Amadeus IT Group,España,BME Madrid,Acción,Tourism,IBEX 35
 ANA.MC,Acciona,España,BME Madrid,Acción,Construction,IBEX 35
 ANE.MC,Acciona Energía,España,BME Madrid,Acción,Energy,IBEX 35
@@ -12436,7 +12433,6 @@ CCEP.L,Coca-Cola Europacific Partners,Reino Unido,Londres,Acción,Beverages,FTSE
 CCH.L,Coca-Cola HBC,Reino Unido,Londres,Acción,Beverages,FTSE 100
 CCL-B.TO,CCL Industries Inc.,Canadá,Toronto,Acción,Consumer Cyclical,S&P/TSX 60
 CCO.TO,Cameco Corporation,Canadá,Toronto,Acción,Energy,S&P/TSX 60
-CFR.SW,Compagnie Financière Richemont SA,Suiza,SIX Suiza,Acción,Retail discretionary,SMI
 CLNX.MC,Cellnex Telecom,España,BME Madrid,Acción,Telecommunications,IBEX 35
 CLS.TO,Celestica Inc.,Canadá,Toronto,Acción,Information Technology,S&P/TSX 60
 CM.TO,Canadian Imperial Bank of Commerce,Canadá,Toronto,Acción,Financial Services,S&P/TSX 60
@@ -12500,12 +12496,9 @@ FTS.TO,Fortis Inc.,Canadá,Toronto,Acción,Utilities,S&P/TSX 60
 G.MI,Generali,Italia,Borsa Italiana,Acción,Insurance,FTSE MIB
 G1A.DE,GEA Group,Alemania,Xetra,Acción,Mechanical Engineering,DAX
 G24.DE,Scout24,Alemania,Xetra,Acción,E-Commerce,DAX
-GALD.SW,Galderma,Suiza,SIX Suiza,Acción,Healthcare,SMI
 GAW.L,Games Workshop,Reino Unido,Londres,Acción,Leisure Goods,FTSE 100
-GEBN.SW,Geberit AG,Suiza,SIX Suiza,Acción,Industrials,SMI
 GIB-A.TO,CGI Inc.,Canadá,Toronto,Acción,Information Technology,S&P/TSX 60
 GIL.TO,Gildan Activewear Inc.,Canadá,Toronto,Acción,Consumer Cyclical,S&P/TSX 60
-GIVN.SW,Givaudan SA,Suiza,SIX Suiza,Acción,Materials,SMI
 GLE.PA,Société Générale,Francia,Euronext París,Acción,Financial Services,CAC 40
 GLEN.L,Glencore,Reino Unido,Londres,Acción,Industrial Metals and Mining,FTSE 100
 GRF.MC,Grifols,España,BME Madrid,Acción,Pharmaceuticals,IBEX 35
@@ -12519,7 +12512,6 @@ HLMA.L,Halma plc,Reino Unido,Londres,Acción,Electronic and Electrical Equipment
 HLN.L,Haleon,Reino Unido,Londres,Acción,"Pharmaceuticals, Biotechnology and Marijuana Producers",FTSE 100
 HNR1.DE,Hannover Re,Alemania,Xetra,Acción,Insurance,DAX
 HO.PA,Thales,Francia,Euronext París,Acción,Industrials,CAC 40
-HOLN.SW,Holcim Limited,Suiza,SIX Suiza,Acción,Materials,SMI
 HSBA.L,HSBC,Reino Unido,Londres,Acción,Banks,FTSE 100
 HSX.L,Hiscox,Reino Unido,Londres,Acción,Non-life Insurance,FTSE 100
 HWDN.L,Howdens Joinery,Reino Unido,Londres,Acción,Retailers,FTSE 100
@@ -12557,8 +12549,6 @@ LGEN.L,Legal & General,Reino Unido,Londres,Acción,Life Insurance,FTSE 100
 LLOY.L,Lloyds Banking Group,Reino Unido,Londres,Acción,Banks,FTSE 100
 LMP.L,LondonMetric Property,Reino Unido,Londres,Acción,Real Estate Investment Trusts,FTSE 100
 LOG.MC,Logista,España,BME Madrid,Acción,Logistics,IBEX 35
-LOGN.SW,Logitech International SA,Suiza,SIX Suiza,Acción,Information technology,SMI
-LONN.SW,Lonza Group AG,Suiza,SIX Suiza,Acción,Healthcare,SMI
 LR.PA,Legrand,Francia,Euronext París,Acción,Industrials,CAC 40
 LSEG.L,London Stock Exchange Group,Reino Unido,Londres,Acción,Finance and Credit Services,FTSE 100
 LTMC.MI,Lottomatica Group,Italia,Borsa Italiana,Acción,Gambling,FTSE MIB
@@ -12582,12 +12572,10 @@ MTS.MC,ArcelorMittal,España,BME Madrid,Acción,Steel,IBEX 35
 MTX.DE,MTU Aero Engines,Alemania,Xetra,Acción,Aerospace & Defence,DAX
 MUV2.DE,Munich Re,Alemania,Xetra,Acción,Financial Services,DAX|Euro Stoxx 50
 NDA-FI.HE,Nordea,Finlandia,Nasdaq Helsinki,Acción,Financials,Euro Stoxx 50
-NESN.SW,Nestlé SA,Suiza,SIX Suiza,Acción,Retail staples,SMI
 NEXI.MI,Nexi,Italia,Borsa Italiana,Acción,Industrial Goods and Services,FTSE MIB
 NG.L,National Grid plc,Reino Unido,Londres,Acción,"Gas, Water and Multi-utilities",FTSE 100
 NN.AS,NN Group,Países Bajos,Euronext Ámsterdam,Acción,Financials,AEX
 NOKIA.HE,Nokia,Finlandia,Nasdaq Helsinki,Acción,Information Technology,Euro Stoxx 50
-NOVN.SW,Novartis International AG,Suiza,SIX Suiza,Acción,Health care,SMI
 NTGY.MC,Naturgy,España,BME Madrid,Acción,Energy,IBEX 35
 NTR.TO,Nutrien Ltd.,Canadá,Toronto,Acción,Basic Materials,S&P/TSX 60
 NWG.L,NatWest Group,Reino Unido,Londres,Acción,Banks,FTSE 100
@@ -12597,7 +12585,6 @@ ORA.PA,Orange,Francia,Euronext París,Acción,Communication Services,CAC 40
 OTEX.TO,Open Text Corporation,Canadá,Toronto,Acción,Information Technology,S&P/TSX 60
 PAH3.DE,Porsche SE,Alemania,Xetra,Acción,Automotive,DAX
 PCT.L,Polar Capital Technology Trust,Reino Unido,Londres,Acción,Closed End Investments,FTSE 100
-PGHN.SW,Partners Group Holding AG,Suiza,SIX Suiza,Acción,Financials,SMI
 PHIA.AS,Philips,Países Bajos,Euronext Ámsterdam,Acción,Health Care,AEX
 PIRC.MI,Pirelli & C.,Italia,Borsa Italiana,Acción,Automobiles and Parts,FTSE MIB
 POW.TO,Power Corporation of Canada,Canadá,Toronto,Acción,Financial Services,S&P/TSX 60
@@ -12625,7 +12612,6 @@ RIO.L,Rio Tinto,Reino Unido,Londres,Acción,Industrial Metals and Mining,FTSE 10
 RKT.L,Reckitt,Reino Unido,Londres,Acción,"Personal Care, Drug and Grocery Stores",FTSE 100
 RMS.PA,Hermès,Francia,Euronext París,Acción,Consumer Cyclical,CAC 40|Euro Stoxx 50
 RNO.PA,Renault,Francia,Euronext París,Acción,Consumer Cyclical,CAC 40
-ROP.SW,Roche Holding AG,Suiza,SIX Suiza,Acción,Health care,SMI
 ROVI.MC,Laboratorios Rovi [es],España,BME Madrid,Acción,Pharmaceuticals,IBEX 35
 RR.L,Rolls-Royce Holdings,Reino Unido,Londres,Acción,Aerospace and Defense,FTSE 100
 RTO.L,Rentokil Initial,Reino Unido,Londres,Acción,Industrial Support Services,FTSE 100
@@ -12640,7 +12626,6 @@ SAP.TO,Saputo Inc.,Canadá,Toronto,Acción,Consumer Staples,S&P/TSX 60
 SBRY.L,Sainsbury's,Reino Unido,Londres,Acción,"Personal Care, Drug and Grocery Stores",FTSE 100
 SCYR.MC,Sacyr,España,BME Madrid,Acción,Construction,IBEX 35
 SDLF.L,Standard Life,Reino Unido,Londres,Acción,Life Insurance,FTSE 100
-SDZ.SW,Sandoz,Suiza,SIX Suiza,Acción,Healthcare,SMI
 SGE.L,Sage Group,Reino Unido,Londres,Acción,Software and Computer Services,FTSE 100
 SGO.PA,Saint-Gobain,Francia,Euronext París,Acción,Industrials,CAC 40|Euro Stoxx 50
 SGRO.L,Segro,Reino Unido,Londres,Acción,Real Estate Investment Trusts,FTSE 100
@@ -12649,16 +12634,13 @@ SHELL.AS,Shell plc,Países Bajos,Euronext Ámsterdam,Acción,Energy,AEX
 SHL.DE,Siemens Healthineers,Alemania,Xetra,Acción,Medical Equipment,DAX
 SHOP.TO,Shopify Inc.,Canadá,Toronto,Acción,Information Technology,S&P/TSX 60
 SIE.DE,Siemens,Alemania,Xetra,Acción,Industrials,DAX|Euro Stoxx 50
-SIKA.SW,Sika AG,Suiza,SIX Suiza,Acción,Materials,SMI
 SLF.TO,Sun Life Financial Inc.,Canadá,Toronto,Acción,Financial Services,S&P/TSX 60
-SLHN.SW,Swiss Life Holding AG,Suiza,SIX Suiza,Acción,Financials,SMI
 SLR.MC,Solaria,España,BME Madrid,Acción,Solar Energy,IBEX 35
 SMIN.L,Smiths Group,Reino Unido,Londres,Acción,General Industrials,FTSE 100
 SMT.L,Scottish Mortgage Investment Trust,Reino Unido,Londres,Acción,Closed End Investments,FTSE 100
 SN.L,Smith & Nephew,Reino Unido,Londres,Acción,Medical Equipment and Services,FTSE 100
 SPM.MI,Saipem,Italia,Borsa Italiana,Acción,Energy,FTSE MIB
 SPX.L,Spirax Group,Reino Unido,Londres,Acción,Industrial Engineering,FTSE 100
-SREN.SW,Swiss Reinsurance Company Ltd,Suiza,SIX Suiza,Acción,Financials,SMI
 SRG.MI,Snam,Italia,Borsa Italiana,Acción,Energy,FTSE MIB
 SSE.L,SSE plc,Reino Unido,Londres,Acción,Electricity,FTSE 100
 STAN.L,Standard Chartered,Reino Unido,Londres,Acción,Banks,FTSE 100
@@ -12684,7 +12666,6 @@ TRN.MI,Terna,Italia,Borsa Italiana,Acción,Utilities,FTSE MIB
 TRP.TO,TC Energy Corporation,Canadá,Toronto,Acción,Energy,S&P/TSX 60
 TSCO.L,Tesco,Reino Unido,Londres,Acción,"Personal Care, Drug and Grocery Stores",FTSE 100
 TTE.PA,TotalEnergies,Francia,Euronext París,Acción,Energy,CAC 40|Euro Stoxx 50
-UBSG.SW,UBS Group AG,Suiza,SIX Suiza,Acción,Financials,SMI
 UCG.MI,UniCredit,Italia,Borsa Italiana,Acción,Financials,Euro Stoxx 50|FTSE MIB
 ULVR.L,Unilever,Reino Unido,Londres,Acción,"Personal Care, Drug and Grocery Stores",FTSE 100
 UMG.AS,Universal Music Group,Países Bajos,Euronext Ámsterdam,Acción,Consumer Discretionary,AEX
@@ -12706,4 +12687,3 @@ WPP.L,WPP,Reino Unido,Londres,Acción,Media,FTSE 100
 WSP.TO,WSP Global Inc.,Canadá,Toronto,Acción,Industrials,S&P/TSX 60
 WTB.L,Whitbread,Reino Unido,Londres,Acción,Travel and Leisure,FTSE 100
 ZAL.DE,Zalando,Alemania,Xetra,Acción,E-Commerce,DAX
-ZURN.SW,Zurich Insurance Group AG,Suiza,SIX Suiza,Acción,Financials,SMI
